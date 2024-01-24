@@ -1,6 +1,6 @@
 ## Installing ESXi
 
-Begin by installing USB Thumbstick and RJ45 cable into correct Super on Server Rack.
+Using [RUFUS](https://rufus.ie/en/), we will be uploading the `VMware-VMvisor-Installer-8.0` to a USB thumbstick, and directly connecting that to our Server Rack.
 
 Then access Super via Browser with assigned Super IP Address.
 
