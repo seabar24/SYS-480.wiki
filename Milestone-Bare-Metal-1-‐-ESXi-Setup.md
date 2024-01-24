@@ -36,30 +36,43 @@ Add ISO Folder to Datastore 2 and add ISO's for pfSense and xubuntu.
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/a5604635-38cf-4372-9b0e-a8f0f974666e)
 ## PFSense Setup/Configuration
 
-![image](https://github.com/seabar24/SYS-350/assets/71162295/474fe7c8-3b1c-465e-8880-5992ad5f144c)
-![image](https://github.com/seabar24/SYS-350/assets/71162295/6f085c16-91a9-4669-a83e-6880818d1221)
-
 - Other, FreeBSD12 (32-bit)
-- Datastore ISO file should be pfsense iso from Datastore 2 ISO Folder.
-- Power on VM and setup firewall accordingly:
+- Drag ISO files from X-Drive to Datastore2 via ‘Upload’. Use the ISO file for pfsense as the CD/DVD.
 
-![image](https://github.com/seabar24/SYS-350/assets/71162295/6e528fa2-320c-46dc-b610-45558513c390)
+![image](https://github.com/seabar24/SYS-350/assets/71162295/474fe7c8-3b1c-465e-8880-5992ad5f144c)
+
+- **Make sure to have Network Adapters set accordingly to the the appropriate WAN and LAN interfaces**
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/b1c1d40a-b86e-4b8d-be31-b8c5b3a5063e)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/0509c52b-2883-42f9-833d-a0db00d859e9)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/89be965f-3033-4ae7-a91d-24ac1a80ad85)
+
+- Upstream gateway: 192.168.7.250
 
 ## MGMT Setup/Configuration
 
-- Use xubuntu ISO from Database 2 for CD.
-- Red Hat Enterprise Linux 7 (64-bit) for Guest OS.
+- Use xubuntu ISO from Database 2 for CD. Check X-Drive if not in Datastore 2.
+- Guest OS: Linux
+- Guest Version: Ubuntu (64-bit)
 - Thin Provisioned Disk
-- **FOR INSTALLATION SET NET ADAPTER to `VM NETWORK`, THEN SWITCH TO `350-INTERNAL` FOR NETWORK CONFIG!**
+- **FOR INSTALLATION SET NET ADAPTER to `VM NETWORK`, THEN SWITCH TO `480-WAN` FOR NETWORK CONFIG!**
 
-![image](https://github.com/seabar24/SYS-350/assets/71162295/d479e91d-4335-4967-98e2-f63c773bf96e)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/e0f06155-3728-4401-869c-5be01078ab1a)
+
+- Power On VM can select the following:
+- Install xubuntu
+- Minimal Installation
+- Create a new user and wait for the install to finish. Afterwards, run this [bash script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh).
 
 Setup appropriate IP Address, Subnet Mask, Gateway (LAN of Firewall), and DNS Server.
 
-Go to LAN Address of Firewall to continue PFSense setup through Wizard.
+Go to LAN Address (https://10.0.17.2/) of Firewall to continue PFSense setup through Wizard.
 
-- Set Hostname of PFSense to `pfX` where X is Super #.
-- Domain: `yourname.local`
-- Primary DNS Server: Same as mgmt1 DNS Server.
+- Set Hostname of PFSense to pfsuperX where X is Super #.
+- Domain: yourname.local
+- Primary DNS Server: 192.168.4.4
+- Secondary DNS Server: 192.168.4.5
 - Uncheck Unblock RFC1918 Private Networks
 - Secure Admin Password, and then Finish
