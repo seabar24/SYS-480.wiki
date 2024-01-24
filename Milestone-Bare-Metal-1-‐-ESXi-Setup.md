@@ -34,6 +34,21 @@ Set/Configure 2 Datastores. Make sure there are 2 devices.
 Add ISO Folder to Datastore 2 and add ISO's for pfSense and xubuntu.
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/a5604635-38cf-4372-9b0e-a8f0f974666e)
+
+## Setting up the Virtual Switch
+
+Traverse to the `Networking` tab within the ESXi Host Client
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/0c9c1bd2-8ffa-47e8-aa41-d9db346ad144)
+
+From here, you go over to `Virtual Switch` and `Add standard virtual switch`. Then add a new switch named `480-WAN`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/af83624c-33af-47de-839e-df7b7bcea71e)
+
+Finally, go over to `Port Groups` and `Add Port Group` and name it `480-WAN` with the Virtual Switch being the same.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1a770c1f-fd87-44b0-bc80-f9a43db68a08)
+
 ## PFSense Setup/Configuration
 
 - Other, FreeBSD12 (32-bit)
@@ -76,3 +91,7 @@ Go to LAN Address (https://10.0.17.2/) of Firewall to continue PFSense setup thr
 - Secondary DNS Server: 192.168.4.5
 - Uncheck Unblock RFC1918 Private Networks
 - Secure Admin Password, and then Finish
+
+## Recording
+
+[SYS480 Milestone 1 Recording](https://drive.google.com/file/d/1aUsek3AlKO874MG5FLaSQkQLtesKj92p/view?usp=sharing)
