@@ -74,3 +74,6 @@ Once done, select option `6` and start Installing Updates
 - This will take about 30 mins to an hour
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/e2d8b88b-32ac-4c40-b279-5a81641efbbe)
+
+Then repeat Installing Updates until there is none left.
+
