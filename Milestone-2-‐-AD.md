@@ -48,9 +48,11 @@ Wait until install is complete
 
 ** **DO NOT SETUP ADMINISTRATOR PASSWORD** **
 
-Once finished, login and go into Administrative Powershell. 
+Instead, enter `Crtl + Shift + F3` to enter Audit Mode to help with SysPrep.
 
-From here, type in the command `sconfig`.
+![image](https://github.com/seabar24/SYS-480/assets/71162295/17c380fc-d7aa-4f68-b515-1ad1b6fc15b1)
+
+From here, go into Administrative PowerShell and type in the command `sconfig`.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/f62755d4-fa40-45f1-843d-208ecbc6550a)
 
