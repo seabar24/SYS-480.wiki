@@ -62,6 +62,10 @@ Select Option `9` and change the timezone to Eastern Standard Timezone
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/7bf93ef8-1ed6-4c2a-a373-b2dae6aac152)
 
+Also set Windows Update to `Manual` via option `5`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c3d7bd8c-1e22-4d02-bc1a-d024517b885c)
+
 Once done, select option `6` and start Installing Updates
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/f4eec342-b951-4323-be55-3d09699b167e)
