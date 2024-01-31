@@ -46,7 +46,7 @@ Select empty drive and click `Next`
 
 Wait until install is complete
 
-** DO NOT SETUP ADMINISTRATOR PASSWORD** 
+** **DO NOT SETUP ADMINISTRATOR PASSWORD** **
 
 Once finished, login and go into Administrative Powershell. 
 
