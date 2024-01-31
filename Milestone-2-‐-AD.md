@@ -75,5 +75,5 @@ Once done, select option `6` and start Installing Updates
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/e2d8b88b-32ac-4c40-b279-5a81641efbbe)
 
-Restart and then repeat Installing Updates until there is none left.
+Restart and then repeat Installing Updates until there are none left.
 
