@@ -46,7 +46,9 @@ Select empty drive and click `Next`
 
 Wait until install is complete
 
-Setup Administrator Password, once finished, login and go into Administrative Powershell. 
+** DO NOT SETUP ADMINISTRATOR PASSWORD** 
+
+Once finished, login and go into Administrative Powershell. 
 
 From here, type in the command `sconfig`.
 
