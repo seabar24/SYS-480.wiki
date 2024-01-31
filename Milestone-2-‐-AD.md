@@ -1,0 +1,68 @@
+## Downloading Windows Server 2019 ISO file
+
+First, download the Windows Server 2019 ISO from the file explorer path: \\rackstation2\CYBER-SHARE\ISOs\SP24\480
+
+Select the `SERVER_EVAL_x64FRE_en-us_1`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/24921561-b0e1-4f3d-9e25-0c183a21fdb6)
+
+Upload the file to your `datastore2`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/316126ca-edea-430d-83f6-19e6cfd6c967)
+
+## SysPreping Windows Server 2019
+From here, create a new VM similar to the settings below:
+
+- Thin Provisioned
+- CD/ROM: Datastore ISO file - `SERVER_EVAL_x64FRE_en-us_1`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/b20c006c-db81-4cd7-822f-3ef87629d7ae)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c928643f-3691-4301-918f-7c0f30a39973)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d068575f-8255-4345-a2c9-855fdecc087a)
+
+Power on Windows Server and go through the following Install pages:
+
+Boot Normally
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/bd26acec-bf77-4522-9a49-723b2622c0b4)
+
+"Press Any Key to Boot from CD"
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/a36d05fa-4d74-4909-96a5-98c459ac794e)
+
+Select `Windows Server 2019 Standard Evaluation (Desktop Experience)` then Click `Next`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/84aac649-3413-4e69-94bb-e8ace3f76462)
+
+Select `Custom: Install Windows only (advanced)`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ceef3288-7d7e-489e-9590-2583f95e1afc)
+
+Select empty drive and click `Next`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/71027f47-4fb4-4d46-9128-b0a20defed3a)
+
+Wait until install is complete
+
+Setup Administrator Password, once finished, login and go into Administrative Powershell. 
+
+From here, type in the command `sconfig`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/f62755d4-fa40-45f1-843d-208ecbc6550a)
+
+Select Option `9` and change the timezone to Eastern Standard Timezone
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/b9456cbe-811a-4c50-8b15-0fa541e1ee13)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7bf93ef8-1ed6-4c2a-a373-b2dae6aac152)
+
+Once done, select option `6` and start Installing Updates
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/f4eec342-b951-4323-be55-3d09699b167e)
+
+- Select (A) for All Updates
+- This will take about 30 mins to an hour
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/e2d8b88b-32ac-4c40-b279-5a81641efbbe)
