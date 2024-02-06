@@ -77,3 +77,34 @@ Once done, select option `6` and start Installing Updates
 
 Restart and then repeat Installing Updates until there are none left.
 
+### Installing VmWare Tools
+
+Within the ESXi Host, rick-click on `DC1`.
+
+From here select `Guest OS` > `Install VMWare Tools`.
+
+Go back into `DC1` and run through the VMWare Tools Setup Wizard.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/47f3fa25-c9c5-491e-9e22-6dd5ad1e142c)
+
+- Select `Typical` as Install and wait for it to finish.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/af6d6540-646d-4c8d-a423-97af017c807d)
+
+### Finishing up SysPrep
+
+Download script from here: [SysPrep](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1) or do a `wget` similar to the command below: 
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c9832615-82da-40cf-b33c-159f0e97926a)
+
+Edit the script in Windows Powershell ISE to look similar below:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/864aa901-432e-4108-a859-3362679f86af)
+
+Save the file and run these commands in PowerShell to allow for the script to run
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c7213ee0-6731-4a5e-9848-46c417849a2d)
+
+Restart and run the `C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml` in a Powershell.
+
+This will power off your Windows Server 2019 box and you are complete with Sysprep!
