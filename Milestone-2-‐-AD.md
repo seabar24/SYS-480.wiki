@@ -166,7 +166,7 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.sean.local -DnsSer
 Add-DhcpServerInDC -DnsName "dc1.sean.local" -IPAddress 10.0.17.4
 Restart-service dhcpserver
 ```
-
+### RDP to Windows from Linux
 To enable RDP on Windows through Powershell, run the following command:
 
 ```
@@ -176,6 +176,8 @@ And then to let it through the firewall, run the command:
 ```
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
+
+From here you can pick your favorite free RDP service, I choose [remmina](https://remmina.org/) as it was pretty straightforward to setup. But you can also choose [xfreerdp](https://www.freerdp.com/) as an alternative.
 ## Recording
 
 [SYS480 Milestone 2 Recording](https://drive.google.com/file/d/1DQqqH44CeEBsEoUAx-Wntl5z2EUeFRlR/view?usp=sharing)
