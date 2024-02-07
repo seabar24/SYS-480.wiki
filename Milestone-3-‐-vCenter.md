@@ -3,3 +3,5 @@
 ## Creating Datacenter
 
 ## Adding ESXi to vCenter
+
+## Recording
