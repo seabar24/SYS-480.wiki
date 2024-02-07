@@ -108,3 +108,5 @@ Save the file and run these commands in PowerShell to allow for the script to ru
 Restart and run the `C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml` in a Powershell.
 
 This will power off your Windows Server 2019 box and you are complete with Sysprep!
+
+## Adding AD DS, DNS, and DHCP
