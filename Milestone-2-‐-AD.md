@@ -110,3 +110,59 @@ Restart and run the `C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /
 This will power off your Windows Server 2019 box and you are complete with Sysprep!
 
 ## Adding AD DS, DNS, and DHCP
+
+Add an Administrative Password. Remember this!
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/8884d251-d921-4840-8521-097b63e82964)
+
+Go within the Powershell and enter the following configuration for the Network Adapter
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/dde67ece-7619-4ae7-ab72-eb6123437d3c)
+
+The Default Gateway and DNS will be set to the pfsense gateway.
+
+Return to the sconfig menu and change the computer name to `DC1`.
+
+**FROM HERE WE WILL BE EXECUTING THE INSTALL FROM XUBUNTU INSTEAD OF DOING IT DIRECTLY**
+
+Run a ssh command to your deployer user on Windows similar to the screenshot below:
+
+```
+deployer@10.0.17.4
+```
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1f013339-83c8-49d1-b363-f989409071f4)
+
+Enter the deployer password and you are now ready to deploy AD, DNS, and DHCP onto you Windows box from Xubuntu.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d16c8f38-1d2b-4970-a32f-048b6733f51a)
+
+Run the following commands to Install ADDS, DNS, and DHCP:
+
+```
+# AD Install
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+Install-ADDSForest -DomainName "sean.local"
+# Creating New AD User
+$password = Read-Host "Please enter a password for the sean.adm user" -AsSecureString
+New-ADUser -Name sean.adm -AccountPassword $password -Passwordneverexpires $true -Enabled $true
+Add-ADGroupMember -Identity "Domain Admins" -Members sean.adm
+Add-ADGroupMember -Identity "Enterprise Admins" -Members sean.adm
+# Adding DNS
+Install-WindowsFeature DNS -IncludeManagementTools
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile “17.0.10.in-addr.arpa.dns”
+Add-DnsServerResourceRecordA -CreatePtr -Name "vcenter" -ZoneName "sean.local” -AllowUpdateAny -IPv4Address "10.0.17.3"
+Add-DnsServerResourceRecordA -CreatePtr -Name "fw-super1" -ZoneName "sean.local" -AllowUpdateAny -IPv4Address "10.0.17.2"
+Add-DnsServerResourceRecordA -CreatePtr -Name "xubuntu-wan" -ZoneName "sean.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName “17.0.10.in-addr.arpa” -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.sean.local."
+# Adding DHCP
+Install-WindowsFeature DHCP -IncludeManagementTools
+netsh dhcp add securitygroups
+Restart-Service dhcpserver
+# Adding DHCP Scope
+Add-DHCPServerv4Scope -Name “sean-scope” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Set-DHCPServerv4Scope -ScopeID 10.0.17.0 -Name “sean-scope” -State Active -LeaseDuration 1.00:00:00
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.sean.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+# Finishing DHCP in Domain Controller
+Add-DhcpServerInDC -DnsName "dc1.sean.local" -IPAddress 10.0.17.4
+Restart-service dhcpserver
+```
