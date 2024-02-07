@@ -169,4 +169,4 @@ Restart-service dhcpserver
 
 ## Recording
 
-[SYS480 Milestone 2 Recording]()
+[SYS480 Milestone 2 Recording](https://drive.google.com/file/d/1DQqqH44CeEBsEoUAx-Wntl5z2EUeFRlR/view?usp=sharing)
