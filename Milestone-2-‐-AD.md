@@ -177,7 +177,7 @@ And then to let it through the firewall, run the command:
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
 
-From here you can pick your favorite free RDP service, I choose [remmina](https://remmina.org/) as it was pretty straightforward to setup. But you can also choose [xfreerdp](https://www.freerdp.com/) as an alternative.
+From here you can pick your favorite free RDP service, I chose [remmina](https://remmina.org/) as it was pretty straightforward to setup. But you can also choose [xfreerdp](https://www.freerdp.com/) as an alternative.
 ## Recording
 
 [SYS480 Milestone 2 Recording](https://drive.google.com/file/d/1DQqqH44CeEBsEoUAx-Wntl5z2EUeFRlR/view?usp=sharing)
