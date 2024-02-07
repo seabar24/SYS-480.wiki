@@ -166,3 +166,7 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain dc1.sean.local -DnsSer
 Add-DhcpServerInDC -DnsName "dc1.sean.local" -IPAddress 10.0.17.4
 Restart-service dhcpserver
 ```
+
+## Recording
+
+[Milestone 2 - AD]()
