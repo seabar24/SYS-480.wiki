@@ -167,6 +167,15 @@ Add-DhcpServerInDC -DnsName "dc1.sean.local" -IPAddress 10.0.17.4
 Restart-service dhcpserver
 ```
 
+To enable RDP on Windows through Powershell, run the following command:
+
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0 
+```
+And then to let it through the firewall, run the command:
+```
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
 ## Recording
 
 [SYS480 Milestone 2 Recording](https://drive.google.com/file/d/1DQqqH44CeEBsEoUAx-Wntl5z2EUeFRlR/view?usp=sharing)
