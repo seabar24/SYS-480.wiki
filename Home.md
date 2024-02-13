@@ -1,3 +1,29 @@
 # SYS-480 Home Page
 
 ## Milestone Bare Metal 1 - ESXi Setup
+> Milestone Bare Metal 1 - ESXi Setup Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-Bare-Metal-1-%E2%80%90-ESXi-Setup)
+
+> Script and Recording
+
+- [Milestone 1 Recording]()
+- [ubuntu-desktop.sh](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
+
+## Milestone 2 - AD
+> Milestone 2 - AD Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-2-%E2%80%90-AD)
+
+> Script and Recording
+
+- [Milestone 2 Recording]()
+- [windowsprep.ps1](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1)
+
+## Milestone 3 - vCenter
+> Milestone 3 - vCenter Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-3-%E2%80%90-vCenter)
+
+> Recording
+- [Milestone 3 Recording]()
