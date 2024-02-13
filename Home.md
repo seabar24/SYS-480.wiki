@@ -7,7 +7,7 @@
 
 > Script and Recording
 
-- [Milestone 1 Recording]()
+- [Milestone 1 Recording](https://drive.google.com/file/d/1aUsek3AlKO874MG5FLaSQkQLtesKj92p/view?usp=sharing)
 - [ubuntu-desktop.sh](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
 
 ## Milestone 2 - AD
@@ -17,7 +17,7 @@
 
 > Script and Recording
 
-- [Milestone 2 Recording]()
+- [Milestone 2 Recording](https://drive.google.com/file/d/1DQqqH44CeEBsEoUAx-Wntl5z2EUeFRlR/view?usp=sharing)
 - [windowsprep.ps1](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1)
 
 ## Milestone 3 - vCenter
@@ -27,3 +27,8 @@
 
 > Recording
 - [Milestone 3 Recording]()
+
+## Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones
+> Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-4-%E2%80%90-VCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
