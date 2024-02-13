@@ -53,6 +53,22 @@ Select deployment size to what is below:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/c989f3d0-c5ea-44a4-a3c7-0725281d19f8)
 
+Set the datastore to the larger of the two and make sure `Thin Disk Mode` is selected for Thin Provisioning
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/41fd8ab3-8015-40fd-8611-54045c10345b)
+
+Finally, we are going to configure the network similar to below:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/fe33aa40-1855-4a34-b28c-c5104f583cf3)
+
+- Network: 480-WAN
+- IP Address: 10.0.17.3
+- Subnet: /24
+- Default Gateway: 10.0.17.2
+- DNS: 10.0.17.4
+
+Once done, click `Finish` and wait for Stage 1 of Deployment to finish. This will take about 5-10 minutes.
+
 
 ## Creating Datacenter
 
