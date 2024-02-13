@@ -27,7 +27,7 @@ Then select `Installer`, this will bring up the UI menu for Installing vCenter
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/fe2454c0-9099-4b68-ac36-cd08aa387061)
 
-### Installing vCenter
+### Installing vCenter - Stage 1
 
 Select `Install` and click next.
 
@@ -69,6 +69,49 @@ Finally, we are going to configure the network similar to below:
 
 Once done, click `Finish` and wait for Stage 1 of Deployment to finish. This will take about 5-10 minutes.
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/df8c4f3b-b5a0-4bb2-9478-e57f1e5f3d6f)
+
+### Installing vCenter - Stage 2
+
+From here, it will go into Stage 2 of the Deployment. Click next to continue onto configuration.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/4b0cb4d0-df26-4208-bea6-324548df2bef)
+
+ Set the Time Synchronization and SSH Access to the NTP server `pool.ntp.org` and `deactivated`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/f64cfe03-2ec2-46a8-b906-e5d5141fc02a)
+
+Log into your vCenter Server
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/0d80dda0-f04a-4b21-85a7-08b6c91187d0)
+
+For SSO Configuration, use the `vsphere.local` domain (we will change it to our domain later). And enter a password for SSO. Then click next
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/8c7f546e-a3df-4ecc-9c6e-9027689f40b8)
+
+Uncheck `Join the VMWare’s Customer Experience Improvement Program (CEIP)`. Then click next and Finish.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/8d50eea5-b001-4886-85d6-b8711a9c9616)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/aa7634b1-e03e-4278-884a-4fd99cac80d4)
+
+Once again, wait for the Install of Stage 2 Deployment to finish. This will take another few minutes.
+
+### Navigating to vCenter
+
+Once done, navigate to your vcenter page shown:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/eaa19101-1317-422c-9fc5-befbbbc3e819)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6973766b-614a-44c0-887c-c12fa9635389)
+
+Launch your vSphere Client and login with your administrator@vsphere.local credentials made earlier
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/2b96d301-b424-4a1c-a09a-e90f6dd3c0cf)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/92cc8b6d-3bb4-406a-835d-5a217b263c37)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/28377a70-2688-4d8b-99ac-e09ad917cdeb)
 
 ## Creating Datacenter
 
