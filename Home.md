@@ -1,2 +1,3 @@
+# SYS-480 Home Page
 
-Welcome to Sean's SYS-480 Page!
+## Milestone 1 - Bare Metal Setup
