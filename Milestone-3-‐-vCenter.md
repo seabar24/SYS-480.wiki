@@ -1,6 +1,6 @@
-## Installing vCenter
+# Installing vCenter
 
-### Mounting VmWare ISO to Xubuntu WAN
+## Mounting VmWare ISO to Xubuntu WAN
 To begin, we are going to right-click on our xubuntu vm and change the CD/DVD to Datastore ISO file. We will be getting the VMWare ISO file from Datastore 2.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/3f3eb380-8450-47b2-838f-8f7bfccc0a89)
@@ -27,7 +27,7 @@ Then select `Installer`, this will bring up the UI menu for Installing vCenter
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/fe2454c0-9099-4b68-ac36-cd08aa387061)
 
-### Installing vCenter - Stage 1
+## Installing vCenter - Stage 1
 
 Select `Install` and click next.
 
@@ -71,7 +71,7 @@ Once done, click `Finish` and wait for Stage 1 of Deployment to finish. This wil
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/df8c4f3b-b5a0-4bb2-9478-e57f1e5f3d6f)
 
-### Installing vCenter - Stage 2
+## Installing vCenter - Stage 2
 
 From here, it will go into Stage 2 of the Deployment. Click next to continue onto configuration.
 
@@ -114,7 +114,45 @@ Launch your vSphere Client and login with your administrator@vsphere.local crede
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/28377a70-2688-4d8b-99ac-e09ad917cdeb)
 
 ## Creating Datacenter
+Next, we are going to create the datacenter for our vcenter called `480-yourname`
+
+Right-click on `vcenter.sean.local` and select `New Datacenter`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1cb674f3-2d4c-4385-8a81-2e6dd48a0a1f)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ee56d368-01bd-40be-ae40-a9af17245e46)
 
 ## Adding ESXi to vCenter
+From here, we are going to add our ESXi Host as a Host of our Datacenter
+
+Right-click on your new Datacenter and select `Add Host`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/be46f230-40e7-45c6-b058-0cb9a78fb5c0)
+
+Set your IP Address to your ESXi Host
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/2d41d8d7-4da4-4889-95bc-71a5468eee36)
+
+Add your ESXi credentials for username and password
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6cc56bfa-d550-483f-9569-ad1663f74f0f)
+
+Select `Yes` for Security Alert and next for Host Summary
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ce90b71c-22ca-465a-955b-5f8168779843)
+
+Select next for Assign license (we will come back to licensing at a later time)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/65164994-5bd2-4f01-b56a-87997de57e2f)
+
+Select `Disabled` for Lockdown mode
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/aa352ac0-bbee-4412-b56b-f86af1b7ee8b)
+
+Select your Datacenter for VM Location and then Finish. Your ESXi Host is added!
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/9999253d-4cd3-4151-b501-fd6a8919dc6c)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/25e49618-1314-4873-a191-39d3be0ec3bc)
 
 ## Recording
