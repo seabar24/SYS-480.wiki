@@ -97,11 +97,10 @@ Uncheck `Join the VMWare’s Customer Experience Improvement Program (CEIP)`. Th
 
 Once again, wait for the Install of Stage 2 Deployment to finish. This will take another few minutes.
 
-### Navigating to vCenter
-
-Once done, navigate to your vcenter page shown:
-
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/eaa19101-1317-422c-9fc5-befbbbc3e819)
+
+### Navigating to vCenter
+Once done, navigate to your vcenter page shown:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/6973766b-614a-44c0-887c-c12fa9635389)
 
