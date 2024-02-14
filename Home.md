@@ -26,7 +26,7 @@
 - [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-3-%E2%80%90-vCenter)
 
 > Recording
-- [Milestone 3 Recording]()
+- [Milestone 3 Recording](https://drive.google.com/file/d/1Vs7F_aVIZICFbi_77R-IVEEfVJxEXWml/view?usp=sharing)
 
 ## Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones
 > Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones Journal Entry
