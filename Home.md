@@ -34,4 +34,4 @@
 - [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-4-%E2%80%90-VCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
 
 > Recording
-- [Milestone 4 Recording]()
+- [Milestone 4 Recording](https://drive.google.com/file/d/1ELg9fx9707FrKTxTbyT00HwU6qDVnwgN/view?usp=sharing)
