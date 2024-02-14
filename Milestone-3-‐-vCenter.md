@@ -156,4 +156,4 @@ Select your Datacenter for VM Location and then Finish. Your ESXi Host is added!
 
 ## Recording
 
-[SYS480 Milestone 3 Recording]()
+[SYS480 Milestone 3 Recording](https://drive.google.com/file/d/1Vs7F_aVIZICFbi_77R-IVEEfVJxEXWml/view?usp=sharing)
