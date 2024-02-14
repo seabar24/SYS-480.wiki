@@ -123,7 +123,215 @@ Finally, go over to Single Sign On again and set the Identity Sources user you a
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/0ec3c67a-cd65-41c4-a96d-98a06f42c725)
 
-
 # Milestone 4.2 Powershell, PowerCLI and Our First Clone
+Login to the xubuntu wan and go to this site to download the dependencies for both Ansible and PowerCLI:
+[Ansible and PowerCLI Dependencies](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies) 
+### Ansible Dependencies Commands
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
+```
+cat >> ~/.ansible.cfg << EOF                                                              
+[defaults]
+host_key_checking = false
+EOF
+```
+### PowerCLI Dependencies Commands
+```
+sudo snap install powershell --classic
+pwsh
+```
+```
+Write-Host $PSVersionTable
+```
+```
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+```
+In xubuntu wan, within the terminal the command `pwsh` is used to use access PowerShell within Ubuntu.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5d713559-ed8e-4636-9a95-61fe7ca4c97f)
+
+Next, within `pwsh`, enter a variable for your vcenter called `$vcenter` and set it equal to your `vcenter.yourname.local`. 
+
+Then connect to your server with the command: `Connect-VIServer -Server $vcenter`
+
+Then enter your vCenter credentials (From Milestone 3 onward, we can login as our Domain Admin for vCenter)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/e1cdb76b-4892-4e5e-96bd-f6b7798b30be)
+
+## PowerCLI VMWare Commands
+
+Use the command `Get-VM ` to see a list of your VMs:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7d389322-b1f1-4dda-a904-6e9553d1c0f0)
+
+Set another variable called `$vm` and make it equal to the command:
+```
+Get-VM -Name DC1
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d7007439-aab3-457c-a65e-c85f57265913)
+
+Set another variable for snapshots called `$snapshot` (Snapshot named may be “Base” depending on your Milestone 2):
+```
+$snapshot = Get-Snapshot -VM $vm -Name “sysprepped”
+```
+Use the command `Get-VMHost` to see the Host VM within vCenter
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1fcb351a-721b-4885-ab8c-88a2a6c40f41)
+
+Set another variable called `$vmhost` to get your Host VM:
+```
+$vmhost = Get-VMHost -Name “super1.sean.local”
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/a6d119f1-659d-4941-a4b4-eac1e8f7cde7)
+
+Use the command `Get-DataStore` to see a list of the Datastores within your vCenter
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/4a36211d-421b-4394-8924-a9c69eed101d)
+
+Set another variable called `$ds` that is set to get your largest Datastore:
+```
+$ds = Get-Datastore -Name “datastore2-super1”
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/61e226db-b500-443b-845c-35894e19a3b3)
+
+## Linked Clones
+Set the `$linkedClone` for the Linked Clone Name:
+```
+$linkedClone = “{0}.linked” -f $vm.name
+```
+Then create a new Linked Clone VM with the following command, using the previous variables in place of the attributes:
+```
+$linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/92153dec-9e76-42f0-9945-678d31c0a2f5)
+
+Create a new variable for a new vm called `$newvm`, we’ll be using the Linked Clone as the VM:
+```
+$newvm = New-VM -Name “server.2019.gui.base” -VM $linkedvm -VMHost $vmhost -Datastore $ds
+```
+Wait for the Virtual Machine to be done and check for it by typing `$newvm`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/30e6998a-8fca-4833-9d22-bc4398bc0017)
+
+Then create a new snapshot of the new vm called `Base`:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/33bb40ca-7d9b-40fc-9add-c79a208e308d)
+
+Then remove the Linked Clone using the command:
+```
+$linkedvm | Remove-VM
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/561f10f2-98ba-47a5-a6bb-0813e546a3df)
+
+## PowerCLI Script
+
+[cloner.ps1](https://github.com/seabar24/SYS-480/blob/Home/cloner.ps1) 
 
 # Milestone 4.3 Ubuntu Server Base VM and Linked CLones
+Log back into your vcenter and rick-click on your `Host` > `New Folder`>`New VM and Template Folder`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/50d4dd24-9974-4f1b-87db-21fa3a5d1bb3)
+
+Name the Folder `PROD`, then repeat and name the second Folder `BASEVM`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7e2b497c-06ea-49e4-8b68-2df5217231ed)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1dd352d3-5587-47b2-a280-01dbd26cf07a)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/3fc85019-c9fd-44b4-ab70-4b2a80491f54)
+
+Drag and drop the VMs we are using in `PROD` and the Linked Clone “Base” VMs into `BASEVM`:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/85aa0d2a-7f5c-4453-96b4-a6d5445dadf1)
+
+## Ubuntu.22.04-lts Server Base
+
+From here, download the latest version of Ubuntu 22.04 Live Server and add it to your `Datastore2-superX`
+
+Download link: https://ubuntu.com/download/server 
+
+From here, create a new Base VM similar to the settings below:
+- Name: `ubuntu.22.04.lts.base`
+- Datastore: datastore2-super1
+- ESXi 8.0 or Later
+- Guest OS: `Linux`
+- Guest OS Version: `Ubuntu Linux (64-bit)`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7c403145-fe3d-44e8-9ed3-0ac4150c9402)
+
+- Thin Provisioned
+- CD/DVD: `Datastore ISO File` - `ubuntu-22.04.3-desktop-amd64.iso`
+
+Drag `ubuntu.22.04.lts.base` into the `BASEVM` Folder
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/04fc6994-a798-482c-82db-ce00574dc980)
+
+### Baselining Ubuntu Server
+
+Power-On the VM and go through the following setup:
+
+Select `Install Ubuntu`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/f42192cd-dcd1-42c3-9228-d9f09f929b55)
+
+Select `Continue`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/a3d008b2-34f2-4ae0-9f8c-7dde58bfaa56)
+
+Select `Minimal Installation` and then select `Continue`. **(Ignore Screenshot)**
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/01059503-4fee-4d29-915f-5594bdc3c327)
+
+Select `Erase disk and install Ubuntu` then click `Install Now`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/557cbab0-990a-489b-b8ab-12b3b925b78b)
+
+Select `Continue`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ce75ea30-a8f6-4806-86bf-2705f2697919)
+
+Select `Burlington (Vermont, United States)` then Select `Continue`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/e24b05f1-93cd-4475-9976-938466867aa6)
+
+Enter your credentials for a `deployer` user similar to below:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/970fe847-3893-44a3-b330-8c9c35e84a3e)
+
+Click `Continue` and wait until installation is complete. This will take a few minutes.
+
+Then select `Restart Now`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/730135b1-52ff-4356-89b3-50b743307a23)
+
+Sign back in as `Deployer` and make sure to install SSH as well as make sure to Update when prompted.
+
+Then Power Off the VM and create a snapshot called `Base`.
+
+## Linked Clone for Ubuntu Server Base
+
+Within xubuntu-wan terminal, run a `pwsh` and create a Linked Clone of the Ubuntu 22.04 lts. (You can follow the [cloner.ps1](https://github.com/seabar24/SYS-480/blob/Home/cloner.ps1) commands up until creating a new vm.)
+
+Once the linked clone is made, we are going to change the Network Adapter via PowerCLI using the command:
+```
+$linkedvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d4447ffa-f163-4d7a-83b9-9f61f448aa1d)
+
+# Recording
+
+[Milestone 4 Recording]()
