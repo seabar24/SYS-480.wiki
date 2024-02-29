@@ -36,3 +36,15 @@
 > Recording and Script
 - [Milestone 4 Recording](https://drive.google.com/file/d/1ELg9fx9707FrKTxTbyT00HwU6qDVnwgN/view?usp=sharing)
 - [cloner.ps1](https://github.com/seabar24/SYS-480/blob/Home/cloner.ps1)
+
+## Milestone 5 - 480.psm1
+> Milestone 5 - 480.psm1 Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-5-%E2%80%90-480.psm1)
+
+>Recording and Scripts
+- [Milestone 5 Recording]()
+- [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1)
+- [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
+- [480-utils.psd1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psd1)
+- [480.json](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480.json)
