@@ -9,4 +9,4 @@
 
 ## Recording
 
-[SYS480 Milestone 5 Recording]()
+[SYS480 Milestone 5 Recording](https://drive.google.com/file/d/1duEdBIHiA55W3R2zhquwR9Y3YF9aWSmO/view?usp=sharing)
