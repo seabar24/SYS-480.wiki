@@ -3,18 +3,22 @@
 
 [480-utils.psm1]()
 
-[6.1 and 6.2 Recordings]()
+[SYS480 Milestone 6.1 and 6.2 Recordings]()
 
 ## 6.3 Ansible Ping
 ### Installing Ansible
 
 ### Recording
-[6.3 Recording]()
+[SYS480 Milestone 6.3 Recording]()
 
 ## 6.4 Vyos Configuration
 
+[SYS480 Milestone 6.4 Recording]()
+
+## Reflection
+
 ## Recordings
 
-[6.1 and 6.2 Recordings]()
-[6.3 Recording]()
-[6.4 Recording]()
+* [SYS480 Milestone 6.1 and 6.2 Recordings]()
+* [SYS480 Milestone 6.3 Recording]()
+* [SYS480 Milestone 6.4 Recording]()
