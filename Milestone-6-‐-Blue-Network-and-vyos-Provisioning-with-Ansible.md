@@ -13,3 +13,8 @@
 
 ## 6.4 Vyos Configuration
 
+## Recordings
+
+[6.1 and 6.2 Recordings]()
+[6.3 Recording]()
+[6.4 Recording]()
