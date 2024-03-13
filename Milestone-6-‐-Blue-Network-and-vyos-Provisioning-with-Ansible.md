@@ -41,6 +41,6 @@ EOF
 
 ## Recordings
 
-* [SYS480 Milestone 6.1 and 6.2 Recordings]()
+* [SYS480 Milestone 6.1 and 6.2 Recordings](https://drive.google.com/file/d/1gZ2r6ctyzsfurD3Q02e3jnSU3UYRBhBw/view?usp=sharing)
 * [SYS480 Milestone 6.3 Recording]()
 * [SYS480 Milestone 6.4 Recording]()
