@@ -4,11 +4,32 @@
 * [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1)
 * [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
 
-[SYS480 Milestone 6.1 and 6.2 Recordings]()
+[SYS480 Milestone 6.1 and 6.2 Recordings](https://drive.google.com/file/d/1gZ2r6ctyzsfurD3Q02e3jnSU3UYRBhBw/view?usp=sharing)
 
 ## 6.3 Ansible Ping
 ### Installing Ansible
 
+Within your xubuntu-wan VM, we will be installing Ansible.
+
+Make 2 new directories within your Github repo called `ansible` and `inventories`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ce7b6e82-f319-413f-858b-44cce8ffa598)
+
+Then, run the following commands to download the Ansible dependencies:
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
+Make sure to cat the `~/.ansible.cfg` file with this command:
+```
+cat >> ~/.ansible.cfg << EOF                                                               
+[defaults]
+host_key_checking = false
+EOF
+```
 ### Recording
 [SYS480 Milestone 6.3 Recording]()
 
