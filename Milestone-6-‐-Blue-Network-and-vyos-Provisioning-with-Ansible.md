@@ -43,6 +43,8 @@ Make it similar to this file here: [fw-blue1-vars.txt](https://github.com/seabar
 
 ## Reflection
 
+This milestone was a lot tougher than I thought it was going to be. It involved a lot of hours troubleshooting my script and adding the new Functions. As well as creating a new Base VM for vyos, cloning it, and remembering how to use vyos commands. And finally Ansible wasn't too bad, but still took a bit to get the hang of.
+
 ## Recordings
 
 * [SYS480 Milestone 6.1 and 6.2 Recordings](https://drive.google.com/file/d/1gZ2r6ctyzsfurD3Q02e3jnSU3UYRBhBw/view?usp=sharing)
