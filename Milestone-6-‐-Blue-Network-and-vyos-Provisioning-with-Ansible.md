@@ -88,7 +88,7 @@ Within `fw-blue1` check to make sure using `cat /config/config.boot | less`:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/1d477506-0992-48ed-b172-2af4fc182207)
 
-Now that our fw-blue1 is set, we must create our yaml file to run the ansible playbook. You can create a similar looking playbook from here: [vyos-config.yaml]()
+Now that our fw-blue1 is set, we must create our yaml file to run the ansible playbook. You can create a similar looking playbook from here: [vyos-config.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/vyos-config.yaml)
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/299231d9-90e4-43b6-aec5-847e259a8f93)
 
