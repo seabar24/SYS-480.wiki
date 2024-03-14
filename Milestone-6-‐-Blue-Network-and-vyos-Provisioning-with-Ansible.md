@@ -79,7 +79,7 @@ scp config.boot.j2 <username>@10.0.17.100:/path/to/directory
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/bf334f29-f1bf-45d4-a0c9-5d5d948a2b25)
 
-Here’s the file that I have edited [config.boot.j2](). Once you are done editing it similar to that, Revert your `fw-blue1` back to `Before Ansible` and then SCP it back to the `/config/config.boot` within fw-blue1.
+Here’s the file that I have edited [config.boot.j2](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/files/vyos/config.boot.j2). Once you are done editing it similar to that, Revert your `fw-blue1` back to `Before Ansible` and then SCP it back to the `/config/config.boot` within fw-blue1.
 
 ```
 scp config.boot.j2 vyos@10.0.17.103:/config/config.boot 
