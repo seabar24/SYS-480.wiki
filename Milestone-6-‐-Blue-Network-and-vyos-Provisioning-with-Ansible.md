@@ -96,7 +96,7 @@ Now that our fw-blue1 is set, we must create our yaml file to run the ansible pl
 
 Once everything is saved and ready to go, traverse to the `ansible` directory within your github repo and run the following command:
 ```
-ansible-playbook -i inventories/fw-blue1-vars.txt --user vyos --ask-pass vyos-config.yml
+ansible-playbook -i inventories/fw-blue1-vars.txt --user vyos --ask-pass vyos-config.yaml
 ```
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/3e547c4d-1e38-46c8-966d-744eeebba0f8)
