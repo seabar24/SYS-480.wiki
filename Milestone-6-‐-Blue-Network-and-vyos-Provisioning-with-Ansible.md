@@ -4,9 +4,7 @@
 * [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1)
 * [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
 
-If you're like me and had `pfsense` as your firewall, here's a guide to making a base vyos VM for purposes of cloning in Milestone 6.2:
-
-[Vyos Setup](https://github.com/seabar24/SYS-480/wiki/Vyos-Setup)
+If you're like me and had `pfsense` as your firewall, here's a guide to making a base vyos VM for purposes of cloning in Milestone 6.2: [Vyos Setup](https://github.com/seabar24/SYS-480/wiki/Vyos-Setup)
 
 [SYS480 Milestone 6.1 and 6.2 Recordings](https://drive.google.com/file/d/1gZ2r6ctyzsfurD3Q02e3jnSU3UYRBhBw/view?usp=sharing)
 
