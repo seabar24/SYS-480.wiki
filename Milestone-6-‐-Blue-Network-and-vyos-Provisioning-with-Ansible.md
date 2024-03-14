@@ -30,7 +30,7 @@ cat >> ~/.ansible.cfg << EOF
 host_key_checking = false
 EOF
 ```
-### Recording
+
 [SYS480 Milestone 6.3 Recording](https://drive.google.com/file/d/1FiUx7cCAFj0pYWHFREPsqORb1X_W5K2E/view?usp=sharing)
 
 ## 6.4 Vyos Configuration
