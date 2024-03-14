@@ -69,7 +69,7 @@ commit
 
 This is setup for later, as this will create the static config.boot file needed for the ansible playbook.
 
-Next, I used a `cat /config/config.boot >> config.boot.j2` to put the output of our config.boot file into a jinja template for setting up ansible playbook to use variables made from our [fw-blue1-vars.txt]() file. 
+Next, I used a `cat /config/config.boot >> config.boot.j2` to put the output of our config.boot file into a jinja template for setting up ansible playbook to use variables made from our [fw-blue1-vars.txt](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/fw-blue1-vars.txt) file. 
 
 I then SCP’d it to my xubuntu wan box to edit it using vscode. (Make sure OpenSSH Server is running on your xubuntu!):
 
