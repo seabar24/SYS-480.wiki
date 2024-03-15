@@ -55,8 +55,8 @@
 - [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-6-%E2%80%90-Blue-Network-and-vyos-Provisioning-with-Ansible)
 
 > Recording and Scripts
-- [Milestone 6 Recordings]()
+- [Milestone 6 Recordings](https://github.com/seabar24/SYS-480/wiki/Milestone-6-%E2%80%90-Blue-Network-and-vyos-Provisioning-with-Ansible#recordings)
 - [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1)
 - [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
-- []()
-- []()
+- [fw-blue1-vars.txt](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/fw-blue1-vars.txt)
+- [vyos-config.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/vyos-config.yaml)
