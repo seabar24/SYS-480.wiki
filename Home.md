@@ -42,9 +42,21 @@
 
 - [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-5-%E2%80%90-480.psm1)
 
->Recording and Scripts
+> Recording and Scripts
 - [Milestone 5 Recording]()
 - [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1)
 - [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
 - [480-utils.psd1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psd1)
 - [480.json](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480.json)
+
+## Milestone 6 - Blue Network and vyos Provisioning with Ansible
+> Milestone 6 - Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-6-%E2%80%90-Blue-Network-and-vyos-Provisioning-with-Ansible)
+
+> Recording and Scripts
+- [Milestone 6 Recordings]()
+- [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1)
+- [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
+- []()
+- []()
