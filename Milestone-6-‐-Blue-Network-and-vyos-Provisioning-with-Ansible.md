@@ -105,7 +105,7 @@ And a successful SSH to our vyos using the new IP:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/f9efe296-d800-4857-b636-ae662a8a7d51)
 
-[SYS480 Milestone 6.4 Recording]()
+[SYS480 Milestone 6.4 Recording](https://drive.google.com/file/d/1SixMiK9GEVe2RGnDIL0UbIFICkdI8lj5/view?usp=sharing)
 
 ## Reflection
 
@@ -115,4 +115,4 @@ This milestone was a lot tougher than I thought it was going to be. It involved 
 
 * [SYS480 Milestone 6.1 and 6.2 Recordings](https://drive.google.com/file/d/1gZ2r6ctyzsfurD3Q02e3jnSU3UYRBhBw/view?usp=sharing)
 * [SYS480 Milestone 6.3 Recording](https://drive.google.com/file/d/1FiUx7cCAFj0pYWHFREPsqORb1X_W5K2E/view?usp=sharing)
-* [SYS480 Milestone 6.4 Recording]()
+* [SYS480 Milestone 6.4 Recording](https://drive.google.com/file/d/1SixMiK9GEVe2RGnDIL0UbIFICkdI8lj5/view?usp=sharing)
