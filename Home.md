@@ -50,7 +50,7 @@
 - [480.json](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480.json)
 
 ## Milestone 6 - Blue Network and vyos Provisioning with Ansible
-> Milestone 6 - Journal Entry
+> Milestone 6 - Blue Network and vyos Provisioning with Ansible Journal Entry
 
 - [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-6-%E2%80%90-Blue-Network-and-vyos-Provisioning-with-Ansible)
 
