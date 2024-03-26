@@ -140,6 +140,10 @@ ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yaml -K
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/0fdf59ba-360c-4b9f-8c3f-d7ca2a3a541c)
 
+Using `Get-IP` we can see that the IP Addresses have changed:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/193b4dd8-a536-495d-a376-a86ab14eb326)
+
 ### Ubuntu
 For Ubuntu, I created the following .yaml file called [ubuntu-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml). This is similar to the `rocky-playbook.yaml` with the only difference really being in `Setup Netplan` instead of `Nmcli`.
 
