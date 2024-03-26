@@ -102,6 +102,18 @@ Then, create the Ansible Playbook that will run to make the DHCP Services availa
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/d9b7d9e3-9640-4fdb-9ed0-0329cfdc0847)
 
+Then run the following command to run the playbook:
+```
+ansible-playbook -i inventories/fw-blue1-vars.yaml --user vyos --ask-pass vyos-blue1-config.yaml
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ac23756a-f6df-4cf7-bedf-6afbf23cafa0)
+
+Using our updated [480-utils.psm](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1), we can create 3 Rocky VM clones and set them to `BLUE-LAN`. Then using the `Get-IP` Function to see their 
+
+## Trouble with the Lab
+
+My biggest issue with the lab was that when cloning my ubuntu servers, I realized that the ISO I had was for `ubuntu-22.04-desktop.iso`. This caused the DHCP Services to not work and I had to make a new Base VM with an `ubuntu-22.04-live.iso` instead. But then I ran into issues with that as it's a common problem with trying to update/install a full Ubuntu server on that. The workaround was setting my Hard Disk from the default 25 GB to 30 GB, and when given the option for `Ubuntu Server` or `Ubuntu (minimal)` I went with minimal. Then when installing and given the chance to reboot/cancel update I went with that.
 
 ## Recordings
 
