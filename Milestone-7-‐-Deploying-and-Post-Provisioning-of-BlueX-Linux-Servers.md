@@ -136,6 +136,10 @@ Then I ran the following command to run the playbook:
 ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yaml -K
 ```
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/126abc17-db55-47fe-b335-33d96c9d8dfe)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/0fdf59ba-360c-4b9f-8c3f-d7ca2a3a541c)
+
 ### Ubuntu
 For Ubuntu, I created the following .yaml file called [ubuntu-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml). This is similar to the `rocky-playbook.yaml` with the only difference really being in `Setup Netplan` instead of `Nmcli`.
 
@@ -147,6 +151,7 @@ Then I ran the following command to run the playbook:
 ```
 ansible-playbook -i inventories/linux.yaml --ask-pass ubuntu-playbook.yaml -K
 ```
+
 ## Recordings
 
 - [Milestone 7.1 + 7.2 Recording](https://drive.google.com/file/d/16nVsWlB-TZ2Ie1N2LLTE3Dx5387ti0hU/view?usp=sharing)
