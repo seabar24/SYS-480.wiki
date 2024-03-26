@@ -116,7 +116,9 @@ Using our updated [480-utils.psm](https://github.com/seabar24/SYS-480/blob/Home/
 ## Rocky and Ubuntu Ansible
 For this Ansible Playbook, we will be setting up a vars yaml for linux boxes. This will be useful as we can run playbooks for both Rocky and Ubuntu simultaneously!
 
-The vars.yaml file is called [linux.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/linux.yaml)
+First, I ran the [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1) and [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1) scripts to create 2 ubuntu clones based off my `ubuntu-22.04-live` BaseVM.
+
+Then I created the vars.yaml file called [linux.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/linux.yaml)
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/6732c0d1-59af-49ce-aa14-a5fada774daf)
 
