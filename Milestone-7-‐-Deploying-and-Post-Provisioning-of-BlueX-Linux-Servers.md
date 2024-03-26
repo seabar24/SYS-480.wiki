@@ -164,3 +164,5 @@ ansible-playbook -i inventories/linux.yaml --ask-pass ubuntu-playbook.yaml -K
 ## Trouble with the Lab
 
 My biggest issue with the lab was that when cloning my ubuntu servers, I realized that the ISO I had was for `ubuntu-22.04-desktop.iso`. This caused the DHCP Services to not work and I had to make a new Base VM with an `ubuntu-22.04-live.iso` instead. But then I ran into issues with that as it's a common problem with trying to update/install a full Ubuntu server on that. The workaround was setting my Hard Disk from the default 25 GB to 30 GB, and when given the option for `Ubuntu Server` or `Ubuntu (minimal)` I went with minimal. Then when installing and given the chance to reboot/cancel update I went with that.
+
+But then that caused further issues with SSH for Ansible and I ended up downloading `ubuntu-22.04.4-live.iso` and created a new BaseVM. Then I repeated the process like before, but didn't choose `minimal` install and the mirrors seemed to work for this version. I was able to successfully install it.
