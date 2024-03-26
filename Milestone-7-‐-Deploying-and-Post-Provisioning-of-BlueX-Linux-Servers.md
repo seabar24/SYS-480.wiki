@@ -109,7 +109,9 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml --user vyos --ask-pass vyos-b
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/ac23756a-f6df-4cf7-bedf-6afbf23cafa0)
 
-Using our updated [480-utils.psm](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1), we can create 3 Rocky VM clones and set them to `BLUE-LAN`. Then using the `Get-IP` Function to see their 
+Using our updated [480-utils.psm](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1), we can create 3 Rocky VM clones and set them to `BLUE-LAN`. Then using the `Get-IP` Function to see their newly given DHCP Addresses.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/bf59a412-4162-42a4-a721-c2633237e755)
 
 ## Trouble with the Lab
 
