@@ -68,8 +68,40 @@ Once the script is done running, Power down your Rocky box and create a screensh
 ## Ansible DHCP w/ Blue1 
 
 ### Static Route
+Before we can start with Ansible DHCP Services, we must set a Static Route for our `fw-blue1`.
+
+This is the process for setting it up within pfsense. First we will be going to our pfsense site in our `xubuntu-wan` box and clicking on `System` > `Routing`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d8febb2a-deb4-46bc-a2c7-27078f857221)
+
+From here, we will be adding a gateway for our Firewall to use for setting the Static Route. Click `Add` under `Gateways` and add the following gateway:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/57ce1723-974e-49dd-8266-a6eb521cb89f)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1e7be2cb-75d6-4f56-8184-63d6196f462b)
+
+Once it's saved, we will be going over to the `Static Route` tab and clicking `Add`. Then add the following Static Route:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/8a6ba686-4817-4c41-a2e5-47553239805e)
+
+Once we save that, `fw-blue1` should now have a static route to it!
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/66169b4f-4f97-48c4-8d8a-6f13d018df4c)
 
 ### Yaml files 
+
+To add DHCP Services using Ansible, we will need to create a new `inventories` file for our `fw-blue1` to have a variables.
+
+[fw-blue1-vars.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/fw-blue1-vars.yaml)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/97ef1104-83b9-4007-a4a3-9618733bf883)
+
+Then, create the Ansible Playbook that will run to make the DHCP Services available on `fw-blue1`.
+
+[vyos-blue1-config.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/vyos-blue1-config.yaml)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d9b7d9e3-9640-4fdb-9ed0-0329cfdc0847)
+
 
 ## Recordings
 
