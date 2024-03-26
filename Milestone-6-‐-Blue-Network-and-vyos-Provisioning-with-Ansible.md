@@ -37,6 +37,8 @@ Within your `inventories` directory, create a new file called `fw-blue1-vars.txt
 
 Make it similar to this file here: [fw-blue1-vars.txt](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/fw-blue1-vars.txt)
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6ed28be6-6660-42ad-8d99-297398beb6ae)
+
 [SYS480 Milestone 6.3 Recording](https://drive.google.com/file/d/1FiUx7cCAFj0pYWHFREPsqORb1X_W5K2E/view?usp=sharing)
 
 ## 6.4 Vyos Configuration
