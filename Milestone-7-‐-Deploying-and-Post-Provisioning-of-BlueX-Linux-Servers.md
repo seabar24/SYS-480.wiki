@@ -113,11 +113,43 @@ Using our updated [480-utils.psm](https://github.com/seabar24/SYS-480/blob/Home/
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/bf59a412-4162-42a4-a721-c2633237e755)
 
-## Trouble with the Lab
+## Rocky and Ubuntu Ansible
+For this Ansible Playbook, we will be setting up a vars yaml for linux boxes. This will be useful as we can run playbooks for both Rocky and Ubuntu simultaneously!
 
-My biggest issue with the lab was that when cloning my ubuntu servers, I realized that the ISO I had was for `ubuntu-22.04-desktop.iso`. This caused the DHCP Services to not work and I had to make a new Base VM with an `ubuntu-22.04-live.iso` instead. But then I ran into issues with that as it's a common problem with trying to update/install a full Ubuntu server on that. The workaround was setting my Hard Disk from the default 25 GB to 30 GB, and when given the option for `Ubuntu Server` or `Ubuntu (minimal)` I went with minimal. Then when installing and given the chance to reboot/cancel update I went with that.
+The vars.yaml file is called [linux.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/linux.yaml)
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6732c0d1-59af-49ce-aa14-a5fada774daf)
+
+For IP Addresses, those can be switched around to the DHCP Address given (if like me you had to delete and recreate clones multiple times this will occur!)
+
+And for the `public_key` you can either create one, or if you're like me and have your github repo cloned and added with SSH to your `xubuntu-wan` box. You can instead copy your public key within you `~/.ssh/authorized_keys` and paste it into the `public_key` under `vars`.
+
+### Rocky
+For Rocky, I created the following .yaml file called [rocky-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/rocky-playbook.yaml)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6da502db-0f02-45c7-81e8-e437965fdb16)
+
+Then I ran the following command to run the playbook:
+```
+ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yaml -K
+```
+
+### Ubuntu
+For Ubuntu, I created the following .yaml file called [ubuntu-p[laybook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml). This is similar to the `rocky-playbook.yaml` with the only difference really being in `Setup Netplan` instead of `Nmcli`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/a4f77c26-064c-4d60-a77c-1b61959e4b5e)
+
+I also made a netplan file called [netplan.yaml.j2](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/files/vyos/netplan.yaml.j2) within `files/vyos` for it to pull from when creating the netplan.
+
+Then I ran the following command to run the playbook:
+```
+ansible-playbook -i inventories/linux.yaml --ask-pass ubuntu-playbook.yaml -K
+```
 ## Recordings
 
 - [Milestone 7.1 + 7.2 Recording](https://drive.google.com/file/d/16nVsWlB-TZ2Ie1N2LLTE3Dx5387ti0hU/view?usp=sharing)
 - [Milestone 7.3 + 7.4 Recording]()
+
+## Trouble with the Lab
+
+My biggest issue with the lab was that when cloning my ubuntu servers, I realized that the ISO I had was for `ubuntu-22.04-desktop.iso`. This caused the DHCP Services to not work and I had to make a new Base VM with an `ubuntu-22.04-live.iso` instead. But then I ran into issues with that as it's a common problem with trying to update/install a full Ubuntu server on that. The workaround was setting my Hard Disk from the default 25 GB to 30 GB, and when given the option for `Ubuntu Server` or `Ubuntu (minimal)` I went with minimal. Then when installing and given the chance to reboot/cancel update I went with that.
