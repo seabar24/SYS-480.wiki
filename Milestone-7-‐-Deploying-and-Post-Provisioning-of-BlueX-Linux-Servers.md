@@ -135,7 +135,7 @@ ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yaml -K
 ```
 
 ### Ubuntu
-For Ubuntu, I created the following .yaml file called [ubuntu-p[laybook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml). This is similar to the `rocky-playbook.yaml` with the only difference really being in `Setup Netplan` instead of `Nmcli`.
+For Ubuntu, I created the following .yaml file called [ubuntu-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml). This is similar to the `rocky-playbook.yaml` with the only difference really being in `Setup Netplan` instead of `Nmcli`.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/a4f77c26-064c-4d60-a77c-1b61959e4b5e)
 
