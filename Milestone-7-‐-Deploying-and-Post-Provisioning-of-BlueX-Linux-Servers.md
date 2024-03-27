@@ -136,9 +136,7 @@ Then I ran the following command to run the playbook:
 ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yaml -K
 ```
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/126abc17-db55-47fe-b335-33d96c9d8dfe)
-
-![image](https://github.com/seabar24/SYS-480/assets/71162295/0fdf59ba-360c-4b9f-8c3f-d7ca2a3a541c)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/23b2083f-7225-427d-ae7d-cf4c5ab1f898)
 
 Using `Get-IP` we can see that the IP Addresses have changed:
 
@@ -155,6 +153,12 @@ Then I ran the following command to run the playbook:
 ```
 ansible-playbook -i inventories/linux.yaml --ask-pass ubuntu-playbook.yaml -K
 ```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/41160693-91ea-457c-9f98-dd0cf594dbe0)
+
+Using `Get-IP` we can see that the IP Addresses have changed:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7f66258f-b23a-4bbb-8835-511fbd6dced9)
 
 ## Recordings
 
