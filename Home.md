@@ -60,3 +60,18 @@
 - [480driver.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480driver.ps1)
 - [fw-blue1-vars.txt](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/fw-blue1-vars.txt)
 - [vyos-config.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/vyos-config.yaml)
+
+## Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers
+> Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers Journal Entry
+
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-7-%E2%80%90-Deploying-and-Post-Provisioning-of-BlueX-Linux-Servers)
+
+> Recordings and Scripts
+- [Milestone 7 Recordings](https://github.com/seabar24/SYS-480/wiki/Milestone-7-%E2%80%90-Deploying-and-Post-Provisioning-of-BlueX-Linux-Servers#recordings)
+- [fw-blue1-vars.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/fw-blue1-vars.yaml)
+- [config.boot.j2](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/files/vyos/config.boot.j2)
+- [vyos-blue1-config.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/vyos-blue1-config.yaml)
+- [linux.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/linux.yaml)
+- [rocky-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/rocky-playbook.yaml)
+- [netplan.yaml.j2](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/files/vyos/netplan.yaml.j2)
+- [ubuntu-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml)
