@@ -76,3 +76,19 @@
 - [rocky-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/rocky-playbook.yaml)
 - [netplan.yaml.j2](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/files/vyos/netplan.yaml.j2)
 - [ubuntu-playbook.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ubuntu-playbook.yaml)
+
+## Milestone 8 - Putting Sec in DevOps
+> Milestone 8 - Putting Sec in DevOps Journal Entry
+
+- [Journal Entry]()
+
+> Recordings and Scripts
+- [Milestone 8 Recording]()
+
+## Milestone 9 - BLUE.LOCAL
+> Milestone 9 - BLUE.LOCAL Journal Entry
+
+- [Journal Entry]()
+
+> Recordings and Scripts
+- [Milestone 9 Recordings]()
