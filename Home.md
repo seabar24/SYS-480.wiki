@@ -88,7 +88,7 @@
 ## Milestone 9 - BLUE.LOCAL
 > Milestone 9 - BLUE.LOCAL Journal Entry
 
-- [Journal Entry]()
+- [Journal Entry](https://github.com/seabar24/SYS-480/wiki/Milestone-9-%E2%80%90-BLUE.LOCAL)
 
 > Recordings and Scripts
 - [Milestone 9 Recordings]()
