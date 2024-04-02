@@ -53,3 +53,13 @@ Then run your `480-utils.psm1` and `480driver.ps1` script to create a new Clone 
 This is for making a Domain Controller on the `BLUE1` network.
 
 After `dc-blue1` is created, run your `Set-Windows-IP` function and add the following to the parameters.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/31243b57-fdcc-4919-856d-13f7942262b8)
+
+After that try an `ssh deployer@10.0.5.5` and if successful, you should be connected to dc-blue1!
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/29c57efa-69fc-4000-9dbd-7e2916ae09f2)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/347cb3c3-0da7-4ec8-ac45-37cb862e8791)
+
+# 9.2 ADDS Deployment
