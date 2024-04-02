@@ -1,0 +1,53 @@
+# 9.1 Server Core Linked Clone
+
+## SysPrep Windows Server Core
+
+Hardware Configuration:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/780300d3-b842-4ca7-89c9-f05a51d90d15)
+
+ISO File `SERVER_EVAL_X64FRE_en-us_1.iso`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ecb41b03-638b-4228-853c-4f133addcf2c)
+
+- Thin Provisioned Hard Disk
+- Network Adapter: 480-WAN
+- Datastore ISO FIle for Install
+
+Similar to SysPrep for Windows Server 2019 for installing [Windows Server 2019](https://github.com/seabar24/SYS-480/wiki/Milestone-2-%E2%80%90-AD#syspreping-windows-server-2019) with some differences:
+
+- Instead of `Windows 2019 Server Standard Evaluation (Desktop Experience)` choose `Windows 2019 Server Standard Evaluation`
+- Once Install is complete, **WE WILL BE SETTING UP ADMINISTRATOR PASSWORD!**
+
+When getting to `Install VMWare Tools` Click on it 
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d369774c-54af-4761-8580-25e18b796b88)
+
+
+Then within the Server, run the command:
+```
+D:\setup64.exe
+```
+
+Go through the default options for installing VMWare Tools and then continue following along with SysPrep here: https://github.com/seabar24/SYS-480/wiki/Milestone-2-%E2%80%90-AD#finishing-up-sysprep 
+
+- Can use `notepad windows-prep.ps1` to edit the windows-prep.ps1 file
+- When met with this:
+
+  ![image](https://github.com/seabar24/SYS-480/assets/71162295/cb49d364-e43d-4b20-9d1b-ff58239f4216)
+
+  Just press ok and run a `shutdown /r` to restart and continue with the SysPrep
+
+Once Powered Off and `CD/DVD` is switched from `Datastore ISO File` to `Client Device`. Make a snapshot called `Base` for making Clones.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/465ca08b-ac01-4bc2-9b54-b8444ba07c65)
+
+Create a new function within [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1) called `Set-Windows-IP` for setting up the Network on Windows Machines:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/0f9e4ad0-fa47-4468-9aec-1963f39aa766)
+
+Then run your `480-utils.psm1` and `480driver.ps1` script to create a new Clone of our `server-2019-core.base` named `dc-blue1`. 
+
+This is for making a Domain Controller on the `BLUE1` network.
+
+After `dc-blue1` is created, run your `Set-Windows-IP` function and add the following to the parameters.
