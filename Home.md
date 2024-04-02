@@ -8,7 +8,7 @@
 > Script and Recording
 
 - [Milestone 1 Recording](https://drive.google.com/file/d/1aUsek3AlKO874MG5FLaSQkQLtesKj92p/view?usp=sharing)
-- [ubuntu-desktop.sh](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
+- [ubuntu-desktop.sh](https://raw.githubusercontent.com/seabar24/SYS-480/Home/ubuntu-desktop.sh)
 
 ## Milestone 2 - AD
 > Milestone 2 - AD Journal Entry
@@ -18,7 +18,7 @@
 > Script and Recording
 
 - [Milestone 2 Recording](https://drive.google.com/file/d/1DQqqH44CeEBsEoUAx-Wntl5z2EUeFRlR/view?usp=sharing)
-- [windowsprep.ps1](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1)
+- [windowsprep.ps1](https://raw.githubusercontent.com/seabar24/SYS-480/Home/windows-prep.ps1)
 
 ## Milestone 3 - vCenter
 > Milestone 3 - vCenter Journal Entry
