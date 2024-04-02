@@ -42,6 +42,8 @@ Once Powered Off and `CD/DVD` is switched from `Datastore ISO File` to `Client D
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/465ca08b-ac01-4bc2-9b54-b8444ba07c65)
 
+## Post-Provisioning DC-Blue1
+
 Create a new function within [480-utils.psm1](https://github.com/seabar24/SYS-480/blob/Home/modules/480-utils/480-utils.psm1) called `Set-Windows-IP` for setting up the Network on Windows Machines:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/0f9e4ad0-fa47-4468-9aec-1963f39aa766)
