@@ -63,3 +63,8 @@ After that try an `ssh deployer@10.0.5.5` and if successful, you should be conne
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/347cb3c3-0da7-4ec8-ac45-37cb862e8791)
 
 # 9.2 ADDS Deployment
+
+# Recordings
+
+- [SYS480 Milestone 9.1 Recording]()
+- [SYS480 Milestone 9.2 Recording]()
