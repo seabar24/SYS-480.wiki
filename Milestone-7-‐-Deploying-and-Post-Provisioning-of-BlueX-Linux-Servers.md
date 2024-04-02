@@ -162,8 +162,8 @@ Using `Get-IP` we can see that the IP Addresses have changed:
 
 ## Recordings
 
-- [Milestone 7.1 + 7.2 Recording](https://drive.google.com/file/d/16nVsWlB-TZ2Ie1N2LLTE3Dx5387ti0hU/view?usp=sharing)
-- [Milestone 7.3 + 7.4 Recording](https://drive.google.com/file/d/1Qnzd7xZv6TepNiqFP5YD6uQ8j5laxJlz/view?usp=sharing)
+- [SYS480 Milestone 7.1 + 7.2 Recording](https://drive.google.com/file/d/16nVsWlB-TZ2Ie1N2LLTE3Dx5387ti0hU/view?usp=sharing)
+- [SYS480 Milestone 7.3 + 7.4 Recording](https://drive.google.com/file/d/1Qnzd7xZv6TepNiqFP5YD6uQ8j5laxJlz/view?usp=sharing)
 
 ## Trouble with the Lab
 
