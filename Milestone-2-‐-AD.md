@@ -93,7 +93,7 @@ Go back into `DC1` and run through the VMWare Tools Setup Wizard.
 
 ### Finishing up SysPrep
 
-Download script from here: [SysPrep](https://github.com/seabar24/SYS-480/blob/Home/windows-prep.ps1) or do a `wget` similar to the command below: 
+Download script from here: [SysPrep](https://raw.githubusercontent.com/seabar24/SYS-480/Home/windows-prep.ps1) or do a `wget` similar to the command below: 
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/c9832615-82da-40cf-b33c-159f0e97926a)
 
