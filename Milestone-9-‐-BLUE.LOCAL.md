@@ -78,7 +78,7 @@ And then I ran the playbook with the following command:
 ansible-playbook -i inventories/windows.yaml Windows-ADDS.yaml –ask-pass -K
 ```
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/258e68b9-0433-4191-8ec6-2c733105b630)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/9d7cefb0-5259-4841-96c5-799c7a7bcfbb)
 
 Then sshing over as `deployer@10.0.5.5` we can use the following commands to verify the changes made.
 
