@@ -63,6 +63,33 @@ After that try an `ssh deployer@10.0.5.5` and if successful, you should be conne
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/347cb3c3-0da7-4ec8-ac45-37cb862e8791)
 
 # 9.2 ADDS Deployment
+Make two new yaml files for Active Directory Domain Services install.
+
+[windows.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/windows.yaml) within the inventories directory and [Windows-ADDS.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/Windows-ADDS.yaml)
+
+### windows.yaml
+![image](https://github.com/seabar24/SYS-480/assets/71162295/fa8c7596-7e5b-4b06-8f0e-64699e20a988)
+
+### Windows-ADDS.yaml
+![image](https://github.com/seabar24/SYS-480/assets/71162295/73c75f9f-9a27-4732-a4cc-0e7d7d13cc7c)
+
+And then I ran the playbook with the following command:
+```
+ansible-playbook -i inventories/windows.yaml Windows-ADDS.yaml –ask-pass -K
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/258e68b9-0433-4191-8ec6-2c733105b630)
+
+Then sshing over as `deployer@10.0.5.5` we can use the following commands to verify the changes made.
+
+```
+hostname
+whoami
+Get-ADGroupMember -Identity “Domain Admins”
+Get-ADGroupOrganizationalUnit -LDAPFilter ‘(name=*)’ -SearchBase ‘OU=BLUE1, DC=BLUE1,DC=LOCAL’ | Format-Table Name
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/629be88a-9aa1-4d48-b27a-e4e7cacd8964)
 
 # Recordings
 
