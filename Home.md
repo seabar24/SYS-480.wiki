@@ -92,3 +92,5 @@
 
 > Recordings and Scripts
 - [Milestone 9 Recordings](https://github.com/seabar24/SYS-480/wiki/Milestone-9-%E2%80%90-BLUE.LOCAL#recordings)
+- [windows.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/windows.yaml)
+- [Windows-ADDS.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/Windows-ADDS.yaml)
