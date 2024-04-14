@@ -86,7 +86,7 @@ Then sshing over as `deployer@10.0.5.5` we can use the following commands to ver
 hostname
 whoami
 Get-ADGroupMember -Identity “Domain Admins”
-Get-ADGroupOrganizationalUnit -LDAPFilter ‘(name=*)’ -SearchBase ‘OU=BLUE1,DC=BLUE1,DC=LOCAL’ | Format-Table Name
+Get-ADGroupOrganizationalUnit -LDAPFilter ‘(name=*)’ -SearchBase ‘OU=blue1,DC=BLUE,DC=local’ | Format-Table Name
 ```
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/629be88a-9aa1-4d48-b27a-e4e7cacd8964)
