@@ -1,6 +1,6 @@
 # 10.1 Users and Groups
 
-First, I created a CSV List to use for our Domain User's and Groups that we are going to be making. This was done using ChatGPT, and can be found here: [NewVegas.csv](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/NewVegas.csv). It's about 100-150 Entries.
+First, I created a CSV List to use for our Domain User's and Groups that we are going to be making. This was done using ChatGPT, and can be found here: [NewVegas.csv](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/NewVegas.csv). It's about 100 Entries.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/0075aa27-3522-4f39-9b42-1d492b6232eb)
 
