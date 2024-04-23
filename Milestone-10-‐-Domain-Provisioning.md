@@ -59,7 +59,7 @@ Set-Windows-IP -VM fs-blue1 -eth Ethernet0 -IP 10.0.5.10 -mask 255.255.255.0 -ga
 
 I then made changes again to the [windows.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/windows.yaml) to add the `file_server` as one of the child hosts.
 
-<screenshot>
+![image](https://github.com/seabar24/SYS-480/assets/71162295/73b930e0-2be9-447f-a24e-2d187949b148)
 
 I then created the [windows-file-server.yaml]() to create the file service on the server, joins it to the domain, creates a file share between the Users and Groups, and creates a GPO that will map each Groups Drive's to the Group's file share.
 # 10.3 Windows 10
