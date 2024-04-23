@@ -50,5 +50,17 @@ Get-ADUser -Identity <user> -Properties MemberOf
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/82daa5e9-6867-4230-83b7-d1064fae0800)
 
 # 10.2 File Services
+I ran my `480-utils` script to create a full clone of my `server-2019-core.base` VM. I then powered it on and changed the password for Administrator. I then ran the following command to change the IP from `480-utils`:
+```
+Set-Windows-IP -VM fs-blue1 -eth Ethernet0 -IP 10.0.5.10 -mask 255.255.255.0 -gate4 10.0.5.2 -nameserver 10.0.5.5
+```
 
+I then made changes again to the [windows.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/windows.yaml) to add the `file_server` as one of the child hosts.
+
+<screenshot>
+
+I then created the [windows-file-server.yaml]() to create the file service on the server, joins it to the domain, creates a file share between the Users and Groups, and creates a GPO that will map each Groups Drive's to the Group's file share.
+
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/db1478bd-1195-4a09-97a1-f132e87b0b6c)
 # 10.3 Windows 10
