@@ -65,3 +65,8 @@ I then created the [windows-file-server.yaml](https://github.com/seabar24/SYS-48
 
 
 # 10.3 Windows 10
+
+# Recordings
+
+[Milestone 10.1 Recording]()
+[Milestone 10.3 Recording]()
