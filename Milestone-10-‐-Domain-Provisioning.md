@@ -2,15 +2,15 @@
 
 First, I created a CSV List to use for our Domain User's and Groups that we are going to be making. This was done using ChatGPT, and can be found here: [NewVegas.csv](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/NewVegas.csv). It's about 100 Entries.
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/0075aa27-3522-4f39-9b42-1d492b6232eb)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5a4bb104-55e7-41d1-9679-eb74636bb00c)
 
 Next, I created the following Ansible Playbook to read the CSV file, create the the `Domain Groups`, make randomized passwords for them, create the `Domain Users` and associate them to their groups and give them their password.
 
-It will also create a new csv file with the genrated passwords and vault it with `Ansible vault`.
+It will also create a new csv file with the generated passwords and vault it with `Ansible vault`.
 
 [ad_groups_users.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/ad_groups_users.yaml)
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/b1a23327-e051-48d2-bba8-17a1379b682d)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ebf041aa-390f-420e-ae72-fc6e0d43e6d7)
 
 I also updated the [windows.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/windows.yaml) to reflect host in `ad_groups_users.yaml`.
 
@@ -20,6 +20,14 @@ Then I ran the playbook with the following command:
 ```
 ansible-playbook -i inventories/windows.yaml --ask-pass -K ad_groups_users.yaml
 ```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5bb3320f-fc5b-4171-815f-09fa5ad79563)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7ac4e96e-43fa-46eb-b254-9c81c37dc5f0)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/8bdcb91a-6fbb-420f-9b9f-1716e31cc94f)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/184fc484-beff-485f-8fb3-7e069daa6d0e)
 # 10.2 File Services
 
 # 10.3 Windows 10
