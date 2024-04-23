@@ -42,10 +42,12 @@ ansible-vault decrypt inventories/generated_passwords.csv
 
 And your `generated_passwords.csv` will be decrypted!
 
-From here, you can check the new Users and Group by logging in as the Domain Admin and searching for some of the Users and Groups with the following commands:
+From here, you can check the new Users and Group by logging in as the Domain Admin and searching for some of the Users and Groups with the following command:
+```
+Get-ADUser -Identity <user> -Properties MemberOf
 ```
 
-```
+![image](https://github.com/seabar24/SYS-480/assets/71162295/82daa5e9-6867-4230-83b7-d1064fae0800)
 
 # 10.2 File Services
 
