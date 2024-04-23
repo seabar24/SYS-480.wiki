@@ -28,6 +28,25 @@ ansible-playbook -i inventories/windows.yaml --ask-pass -K ad_groups_users.yaml
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/8bdcb91a-6fbb-420f-9b9f-1716e31cc94f)
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/184fc484-beff-485f-8fb3-7e069daa6d0e)
+
+The passwords for the new users will be added to the `generated_passwords.csv` and be encrypted using `ansible-vault encrypt`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/4b084c3b-25b2-49b3-b8f6-de9a67e894aa)
+
+For viewing the passwords that are randomly generated, you can use the command:
+```
+ansible-vault decrypt inventories/generated_passwords.csv
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/9ea37e25-ac87-43fa-8ef0-021d04187352)
+
+And your `generated_passwords.csv` will be decrypted!
+
+From here, you can check the new Users and Group by logging in as the Domain Admin and searching for some of the Users and Groups with the following commands:
+```
+
+```
+
 # 10.2 File Services
 
 # 10.3 Windows 10
