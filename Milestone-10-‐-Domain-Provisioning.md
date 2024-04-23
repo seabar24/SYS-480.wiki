@@ -61,5 +61,7 @@ I then made changes again to the [windows.yaml](https://github.com/seabar24/SYS-
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/73b930e0-2be9-447f-a24e-2d187949b148)
 
-I then created the [windows-file-server.yaml]() to create the file service on the server, joins it to the domain, creates a file share between the Users and Groups, and creates a GPO that will map each Groups Drive's to the Group's file share.
+I then created the [windows-file-server.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/windows-file-server.yaml) to create the file service on the server, joins it to the domain, creates a file share between the Users and Groups, and creates a GPO that will map each Groups Drive's to the Group's file share.
+
+
 # 10.3 Windows 10
