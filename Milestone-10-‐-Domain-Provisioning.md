@@ -82,11 +82,15 @@ ansible-playbook -i inventories/windows.yaml --ask-pass -K windows-file-server.y
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/098bad34-64b5-4a5d-acda-9f42f6f40169)
 
 # 10.3 Windows 10 Workstation
-I booted a new Windows 10 Workstation via the `server.2019.gui.base` BaseVM.
+I booted a new Windows 10 Workstation via the `server.2019.gui.base` BaseVM and using the `480-utils` to create a Full Clone.
 
-I then made [windows-workstation-server.yaml]() that domain joins the Workstation to `blue.local`
+I updated the [windows.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/windows.yaml) again to add the `workstation` host to the inventories.
 
-<screenshot>
+![image](https://github.com/seabar24/SYS-480/assets/71162295/fe48b6bf-2159-4033-920d-b8c29bdb45af)
+
+I then made [windows-workstation-server.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/windows-workstation-server.yaml) that domain joins the Workstation to `blue.local`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ea9dd9f3-60af-494d-81a9-16eb9aad30e7)
 
 I then ran the playbook with the following command:
 ```
