@@ -82,7 +82,20 @@ ansible-playbook -i inventories/windows.yaml --ask-pass -K windows-file-server.y
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/098bad34-64b5-4a5d-acda-9f42f6f40169)
 
 # 10.3 Windows 10 Workstation
+I booted a new Windows 10 Workstation via the `server.2019.gui.base` BaseVM.
 
+I then made [windows-workstation-server.yaml]() that domain joins the Workstation to `blue.local`
+
+<screenshot>
+
+I then ran the playbook with the following command:
+```
+ansible-playbook -i inventories/windows.yaml --ask-pass -K windows-workstation-server.yaml
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5c7e794f-3f04-46e0-82bb-933137ebe821)
+
+Then you can test to see the File Share via File Explorer for two users in different Groups by logging in as them.
 # Recordings
 
 - [Milestone 10.1 Recording]()
