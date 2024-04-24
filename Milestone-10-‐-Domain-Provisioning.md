@@ -100,6 +100,13 @@ ansible-playbook -i inventories/windows.yaml --ask-pass -K windows-workstation-s
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/5c7e794f-3f04-46e0-82bb-933137ebe821)
 
 Then you can test to see the File Share via File Explorer for two users in different Groups by logging in as them.
+# Troubleshooting
+A lot of my troubleshooting was spent on the CSV File correctly reading and adding new Domain Groups and Users, since a lot of the names were atypical to the normal Windows Groups and Users. There was losts issues with the ansible vault not creating the the CSV file with the randomly generated passwords, but those eventually worked themselves out by fixing the CSV.
+
+The second biggest headache was making the script for GPO Policies and Mapping Drives. The DC-Blue1 didn't have Group Policy Feature installed and would cause issues with the script running and not properly create mapped drives for each Group.
+
+
+
 # Recordings
 
 - [Milestone 10.1 Recording]()
