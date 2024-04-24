@@ -63,8 +63,25 @@ I then made changes again to the [windows.yaml](https://github.com/seabar24/SYS-
 
 I then created the [windows-file-server.yaml](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/windows-file-server.yaml) to create the file service on the server, joins it to the domain, creates a file share between the Users and Groups, and creates a GPO that will map each Groups Drive's to the Group's file share.
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/fc89d412-4cfc-4700-ac56-6001e889685b)
 
-# 10.3 Windows 10
+It will pull down the [mapping-drives.ps1](https://github.com/seabar24/SYS-480/blob/Home/modules/ansible/inventories/mapping-drives.ps1) script to Map Drives to each of the File Shares. This will create the Group Policy Object (GPO) as well as creating a Windows ACL to control the access over each File Share. The GPO creation is assigned to each Group added and their drivers so that they won't be able to interact with each.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/9836641a-9275-486c-a1ee-f7133593bc8a)
+
+Then I ran the ansible playbook with following command:
+```
+ansible-playbook -i inventories/windows.yaml --ask-pass -K windows-file-server.yaml
+```
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6a5a2c94-38fd-4dda-adb2-57e50f736b23)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/9b5fe368-24ee-4d87-b0d3-20e62b8e7f3d)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d4f99d3a-d81a-4578-ad16-ec58bb37dd0c)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/098bad34-64b5-4a5d-acda-9f42f6f40169)
+
+# 10.3 Windows 10 Workstation
 
 # Recordings
 
