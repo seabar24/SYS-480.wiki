@@ -86,4 +86,4 @@ ansible-playbook -i inventories/windows.yaml --ask-pass -K windows-file-server.y
 # Recordings
 
 - [Milestone 10.1 Recording]()
-- [Milestone 10.3 Recording]()
+- [Milestone 10.2/10.3 Recording]()
