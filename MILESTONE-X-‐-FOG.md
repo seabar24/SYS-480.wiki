@@ -35,6 +35,8 @@ Select `Installation Destination` and pick one of the disks for the Installation
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/b4c4287f-5ef3-4ac0-985e-4aa355ac56e0)
 
+> Ignore that this screenshot says 16 GB, I redid the Rocky Install and made the Hard Disks 25 GBs.
+
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/29ab8d89-172b-4905-ab9e-823423341d1d)
 
 Click `Done` and then select `User Creation` to create our `deployer` users, make them Administrator, and create a password for them to do SysPrep:
