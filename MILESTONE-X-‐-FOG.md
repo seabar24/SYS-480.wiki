@@ -17,7 +17,7 @@ Then once that is done, go into your `Xubuntu-wan` box and create a new Base VM 
 
 Customization hardware:
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/27e5047a-87d2-4852-92ac-3db6d15f809b)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/e649c988-f92c-4189-9332-da4202dd5c80)
 
 - **Make sure to add a 2nd Hard disk!**
 - Thin Provisioning on both
@@ -46,6 +46,14 @@ Once done, click `Begin Installation` and wait for the install to finish. This w
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/98933d4e-d50c-4de0-bc8b-1a57350de835)
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/179a7abe-d7b4-46fa-80e6-2dea7c4878df)
+
+Once the install is done, make sure to Install VMWare Tools, OpenSSH Server and disable IPv6:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/43365d52-550f-4a95-bac0-760a3e0972ed)
+
+You can use this `ubuntu-sealer.sh` as a reference for the type of SysPrep we are doing:
+
+[ubuntu-desktop.sh](https://github.com/seabar24/SYS-480/blob/Home/ubuntu-desktop.sh)
 
 Once installation is done, Power down the VM and set the `CD/DVD` to `Client Device` and the `Network Adapter` to 480-WAN:
 
