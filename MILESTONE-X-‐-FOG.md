@@ -249,3 +249,23 @@ Once done, you will get your default `fog` login/password, sign into the `https:
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/25bd22c2-8d78-4bc6-905d-9321c545c810)
 
 # Image Capturing
+
+## Pre-Setup
+
+Before starting Image Captures, we need to add a couple of rules to our DHCP Server on DC1.
+
+In `Scope Options`, select the following for our `fog` server:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1e4b0383-e2f0-42d6-8b4a-91f3c0506de2)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/fd5eefc4-0adb-41ff-8dc4-b0822253b699)
+
+Select `Apply` & `Ok` to save those settings.
+
+## Setup
+
+For this portion, we are going to take our `Base` Snapshot under our `Xubuntu-wan` VM when we set it up and make an Image Capture of it to become an actual VM and put it under our `BaseVM` folder.
+
+
+First, use the `480-utils` script to create Full Clone VM of `Xubuntu-wan`. Name the new clone `xubuntu-20.04-base`.
+
