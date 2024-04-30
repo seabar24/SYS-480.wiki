@@ -8,6 +8,8 @@ Use the following link to get a Rocky 8 ISO file to create a new `FOG` Server of
 
 Once the download is done, upload it to your Datastore 2 on your ESXi Host for VM Creation.
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/a63a7a54-8109-4570-b394-0fa12242aa82)
+
 Then once that is done, go into your `Xubuntu-wan` box and create a new Base VM called `Rocky-8.base`.
 
 - OS Family: `Linux`
