@@ -1,4 +1,4 @@
-## Rocky 8 Prep
+# Rocky 8 Prep
 
 Use the following link to get a Rocky 8 ISO file to create a new `FOG` Server off of:
 
@@ -78,13 +78,13 @@ And finally create a new snapshot called `Base`.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/78997320-a325-43de-bae4-cd11e10cf59c)
 
-## Fog Installation
-### Cloned VM Creation
+# Fog Installation
+## Cloned VM Creation
 For FOG Installation, create a Full Clone of the newly made `Rocky-8.base` VM and call it `FOG`.
 
 Use the `480-utils` script to create the Full Clone and then Power it On.
 
-### DC1
+## DC1
 
 Make sure to add `A` and `PTR` Records for NS Lookup on the Fog Server:
 
@@ -112,7 +112,7 @@ sudo passwd
 sudo usermod -aG wheel <username>
 ```
 
-### File System Mounting
+## File System Mounting
 
 Login in as root on `fog` and check your disks using `fdisk -l`. Take note of the partitioned disk with our OS running off it, and the second hard disk that is unpartitioned. 
 
@@ -165,7 +165,7 @@ We can see if fstab worked by looking in the `/images` directory and seeing this
 
 Then do a reboot of your `fog` server.
 
-### FOG Installation
+## FOG Installation
 From here, we are going to do a git pull of the `fogproject` from github using the following commands:
 ```
 yum install git
@@ -212,7 +212,7 @@ The install will be finished once you get to the screen:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/084b63d9-fdc8-4427-9b93-98b70d033815)
 
-### Firewall Setup
+## Firewall Setup
 
 Before going to the link in the install, access the fog server via SSH and set the `firewall-cmd` to following settings:
 
@@ -241,4 +241,4 @@ Then click `Enter` on the Fog Server to continue. This part will take awhile:
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/bd464ccc-0ad0-4df5-a4ec-7e7d30d50456)
 
 
-## Image Capturing
+# Image Capturing
