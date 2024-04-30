@@ -228,4 +228,17 @@ For the `/images` directory, we are going to modify the permissions so that `roo
 - chown root:fogproject
 - chmod 775
 
+Now that permissions and services are setup, traverse to the fog installation page in the `Xubuntu-wan` browser at `https://10.0.17.5/fog/management`:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/3757da65-e9cd-4365-a3c7-846a834b657c)
+
+Click to do the Installation:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5483083a-d163-494f-b98c-e3491e35ab4c)
+
+Then click `Enter` on the Fog Server to continue. This part will take awhile:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/bd464ccc-0ad0-4df5-a4ec-7e7d30d50456)
+
+
 ## Image Capturing
