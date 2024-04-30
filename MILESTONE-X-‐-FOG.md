@@ -17,7 +17,7 @@ Then once that is done, go into your `Xubuntu-wan` box and create a new Base VM 
 
 Customization hardware:
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/70bdc785-8025-4806-8f8a-e669837b324c)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/27e5047a-87d2-4852-92ac-3db6d15f809b)
 
 - **Make sure to add a 2nd Hard disk!**
 - Thin Provisioning on both
