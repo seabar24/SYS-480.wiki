@@ -269,3 +269,7 @@ For this portion, we are going to take our `Base` Snapshot under our `Xubuntu-wa
 
 First, use the `480-utils` script to create Full Clone VM of `Xubuntu-wan`. Name the new clone `xubuntu-20.04-base`.
 
+Then use the script again to create a clone from `xubuntu-20.04-base` and call it `xubuntu-capture-target`.
+
+
+
