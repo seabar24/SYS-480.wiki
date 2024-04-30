@@ -20,3 +20,7 @@ Customization hardware:
 - **Make sure to add a 2nd Hard disk!**
 - Thin Provisioning on both
 - CD/DVD: Datastore ISO File - `Rocky-8.9-x86_64-minimal.iso`
+
+## Fog Installation
+
+## Image Capturing
