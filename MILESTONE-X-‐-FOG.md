@@ -1,4 +1,4 @@
-## Rocky Prep
+## Rocky 8 Prep
 
 Use the following link to get a Rocky 8 ISO file to create a new `FOG` Server off of:
 
