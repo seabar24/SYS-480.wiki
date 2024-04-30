@@ -41,11 +41,14 @@ Click `Done` and then select `User Creation` to create our `deployer` users, mak
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/d1205489-d9ae-4272-ae21-3cec3fc89586)
 
-Once done, click `Begin Installation` and wait for the install to finish:
+Once done, click `Begin Installation` and wait for the install to finish. This will take some time:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/98933d4e-d50c-4de0-bc8b-1a57350de835)
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/179a7abe-d7b4-46fa-80e6-2dea7c4878df)
+
+Once installation is done, Power down the VM and set the `CD/DVD` to `Client Device` and the `Network Adapter` to 480-WAN:
+
 
 
 ## Fog Installation
