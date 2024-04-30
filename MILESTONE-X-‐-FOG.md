@@ -240,5 +240,12 @@ Then click `Enter` on the Fog Server to continue. This part will take awhile:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/bd464ccc-0ad0-4df5-a4ec-7e7d30d50456)
 
+Once done, you will get your default `fog` login/password, sign into the `https://10.0.17.5/fog/management` page from here:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d4452a98-328b-4827-b90d-e61c74cc7228)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ec75cf33-1ad9-4f8a-b982-17ccea1be12d)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/25bd22c2-8d78-4bc6-905d-9321c545c810)
 
 # Image Capturing
