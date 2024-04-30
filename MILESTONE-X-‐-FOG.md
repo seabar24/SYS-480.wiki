@@ -174,6 +174,58 @@ git clone https://github.com/FOGProject/fogproject.git
 
 SELinux does not like the `fogproject`, so we need to set SELinux to be permissive or off. As well as set the correct services through the Firewall for fog to work correctly.
 
+First, traverse over to `~/fogproject/bin/` and run the install script called `installfog.sh`. We are going to go step-by-step to disable SELinux and enable to correct services for fog to work during the install.
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c3d3260b-a250-4101-9f50-1ba315353678)
+
+Set `Y` for setting SELinux to pervassive:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/25a944db-5b4e-499f-a9bb-62591a813226)
+
+Select `N` for disabling the local firewall:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/f73febdf-ce7a-4863-bcf2-fbbdebe78c31)
+
+Select `Redhat Based Linux (Redhat, Alma, Rocky, CentOS, Mageia)` for the version of Linux:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/2f6e3eae-445f-4851-bfdf-0d8d032dbf0a)
+
+Select `Normal` Installation for FOG Server:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/74f0b530-802d-4e19-b898-9fdd27fc6bb1)
+
+Select `N` for the DHCP Options and `y` for HTTPS Option for FOG. And also keep the hostname given earlier:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/b936ff55-76cb-41b2-bb2e-cbce0e269368)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/00da4393-cbf4-4e2b-b7a6-6d386c2c4f81)
+
+Once you get to this screen and confirm the settings are correct, select `Y` to continue. This will take some time to complete.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6f89f2c0-8f7d-46e4-920b-c9b5a022c264)
+
+After a little bit, you will be met with setting a password for the new database. **Remember this password**.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/eb15d426-8496-4592-b398-c8267f907511)
+
+The install will be finished once you get to the screen:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/084b63d9-fdc8-4427-9b93-98b70d033815)
+
+### Firewall Setup
+
+Before going to the link in the install, access the fog server via SSH and set the `firewall-cmd` to following settings:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/751b8a23-4319-4f0b-a29d-bd9344a68e23)
+
+- Make sure to add them using `--permanent`
+- Make sure to do a `firewall-cmd --reload`
+
+For the `/images` directory, we are going to modify the permissions so that `root` is the owner, `fogproject` is the group owner, and the permissions are `drwxrwxr-x`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ea2a1949-d5e6-48b0-8aeb-e390b01d4672)
+
+- chown root:fogproject
+- chmod 775
 
 ## Image Capturing
