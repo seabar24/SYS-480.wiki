@@ -57,10 +57,123 @@ You can use this `ubuntu-sealer.sh` as a reference for the type of SysPrep we ar
 
 [ubuntu-desktop.sh](https://github.com/seabar24/SYS-480/blob/Home/ubuntu-desktop.sh)
 
-Once installation is done, Power down the VM and set the `CD/DVD` to `Client Device` and the `Network Adapter` to 480-WAN:
+or run the following commands:
+```
+# Installing OpenSSH
+sudo yum update
+sudo yum install -y openssh-server
+sudo systemctl start sshd
+sudo systemctl enable sshd
+ssh-keygen -t rsa -b 4096
+# Disabling IPv6
+sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
+```
 
+Once that's done, Power down the VM and set the `CD/DVD` to `Client Device` and the `Network Adapter` to 480-WAN:
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/85404535-0426-4bea-9b93-45622724df52)
+
+And finally create a new snapshot called `Base`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/78997320-a325-43de-bae4-cd11e10cf59c)
 
 ## Fog Installation
+### Cloned VM Creation
+For FOG Installation, create a Full Clone of the newly made `Rocky-8.base` VM and call it `FOG`.
+
+Use the `480-utils` script to create the Full Clone and then Power it On.
+
+### DC1
+
+Make sure to add `A` and `PTR` Records for NS Lookup on the Fog Server:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/835b8c60-55f3-4cfb-87f0-c8b4c49d0c7f)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/109cc374-4dea-40b3-a3a2-2e87fc9fbe2b)
+
+Then manually set the IP Address to `10.0.17.5`, create sudo user for `fog`, and set the hostname to `fog`.
+
+```
+sudo nmtui
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1f21c5b1-e0ce-45a6-ab2d-c70e8ce77155)
+
+`Set Hostname`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d3966386-1d87-4014-bda7-0128f49fcda7)
+
+Adding the `fog` sudo user:
+
+```
+sudo useradd <username>
+sudo passwd
+sudo usermod -aG wheel <username>
+```
+
+### File System Mounting
+
+Login in as root on `fog` and check your disks using `fdisk -l`. Take note of the partitioned disk with our OS running off it, and the second hard disk that is unpartitioned. 
+
+`/dev/sda` being the Partitioned disk.
+
+`/dev/sdb` being the unpartitioned disk.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/0353c070-df6c-4024-9a77-b923fca5877c)
+
+We will mount our `/dev/sdb` and make a new partition using `fdisk /dev/sdb`. Select the defaults when creating the new partition:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/20214085-de7f-46e7-ab05-42f8c279552e)
+
+Then type `w` to write the partition to the disk:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/8b706b0b-ce60-41f0-adbe-5392bf9fe359)
+
+Doing another `fdisk -l` we can see a new partition called `/dev/sdb1`. This is a raw partition that has not been formatted to the file system. 
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c1eaad6a-db0b-4c2f-9cb1-42711472fd3f)
+
+We will be creating a ext4 file system on this raw partition with the following commands:
+```
+mkfs.ext4 /dev/sdb1
+```
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/466f2215-f581-4f18-879f-7cd629dcfb6d)
+
+Now we are going to mount the filesystem in a way that will mount it every time we boot up the system.
+
+Make a new directory called `images`:
+```
+mkdir /images
+```
+
+Then edit the file called `fstab` in `/etc/fstab/` according to the screenshot below:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/e07a420e-ca24-4429-9407-189eb2ee7176)
+
+Save and exit that file. Then run the command:
+```
+mount -a
+```
+
+If prompted, make sure to run the command `systemctl daemon-reload` to make sure the file system is booted when restarted.
+
+We can see if fstab worked by looking in the `/images` directory and seeing this:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5e300971-3df4-4893-8568-962b7142e21a)
+
+Then do a reboot of your `fog` server.
+
+### FOG Installation
+From here, we are going to do a git pull of the `fogproject` from github using the following commands:
+```
+yum install git
+git clone https://github.com/FOGProject/fogproject.git
+```
+
+SELinux does not like the `fogproject`, so we need to set SELinux to be permissive or off. As well as set the correct services through the Firewall for fog to work correctly.
+
+
 
 ## Image Capturing
