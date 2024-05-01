@@ -332,3 +332,21 @@ Boot up `xubuntu-target-capture` again and make sure to boot to the `EFI Network
 Once the Image Capture is complete, we can see that it is changes within the `Images` tab on FOG:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/46000a05-d4f0-4917-ad92-c55f3411b2ff)
+
+## Deploy VM from Image
+
+Create a new VM called `Xubuntu-deploy`. 
+
+- CPU: 1 GB
+- Memory: 2 GB
+- Hard Disk: 31 GB, Thin Provisioned
+
+Once booted up, it should boot according to the `EFI Network` Boot, but if not do a quick `sudo systemctl reboot --firmware-setup` and boot it via `EFI Network`.
+
+Once in the FOG Project page, we are going to select `Deploy Image`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/46229920-2b43-47db-baac-a840942a620e)
+
+Select our `Xubuntu-20.04` and wait for the Deployment to complete.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/d61dda59-cf28-46a5-89e8-656ddc6fe71b) 
