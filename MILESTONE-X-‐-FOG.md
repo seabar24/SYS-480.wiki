@@ -301,7 +301,10 @@ Boot up `xubuntu-target-capture` and select the following Boot Option:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/7476f624-7ebf-4373-9534-c7058a363f41)
 
-Change the Boot Order so that it will Boot to the `EFI Network`. From here, the PXE will grab it and set it up for FOG Imaging.
+Change the Boot Order so that it will Boot to the `EFI Network`. From here, the PXE will grab it and set it up for FOG Imaging. **MAKE SURE THAT YOUR BOOT OPTION HAS THE SECURE BOOT UNCHECKED!! THIS CAUSED ME A HEADACHE FOR AN HOUR!!!**
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/417973a0-6ae2-4f4e-9461-207d4e0ea12c)
+
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/dd1bedc8-7745-4a53-81e6-41719f6671dd)
 
