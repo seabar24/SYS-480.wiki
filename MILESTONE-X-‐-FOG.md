@@ -350,3 +350,7 @@ Once in the FOG Project page, we are going to select `Deploy Image`.
 Select our `Xubuntu-20.04` and wait for the Deployment to complete.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/d61dda59-cf28-46a5-89e8-656ddc6fe71b) 
+
+Once it's complete, we can then login in to our newly deployed xubuntu VM!
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/ac1cf01f-b348-49a9-ac4e-6f80a78c83e7)
