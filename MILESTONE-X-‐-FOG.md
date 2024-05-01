@@ -260,22 +260,21 @@ In `Scope Options`, select the following for our `fog` server:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/fd5eefc4-0adb-41ff-8dc4-b0822253b699)
 
+**IF YOUR XUBUNTU-CAPTURE-TARGET** IS UNABLE TO BOOT TO BIOS IN THE NEXT COMING STEPS. (LIKE MINES DID). THEN SET THE `067 Bootfile Name` STRING VALUE TO `ipxe.efi` INSTEAD OF `undionly.kpxe`!!!!!!!!!**
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c994281a-e617-413d-8716-172c26c5595b)
+
 Select `Apply` & `Ok` to save those settings.
 
 ## Setup
 
 For this portion, we are going to take our `Base` Snapshot under our `Xubuntu-wan` VM when we set it up and make an Image Capture of it to become an actual VM and put it under our `BaseVM` folder.
 
-
 First, use the `480-utils` script to create Full Clone VM of `Xubuntu-wan`. Name the new clone `xubuntu-20.04-base`.
 
 Then use the script again to create a clone from `xubuntu-20.04-base` and call it `xubuntu-capture-target`.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/77e74723-5cd3-4c5a-b928-a6f504a61862)
-
-Go into the settings for the `xubuntu-capture-target` and make sure the Boot Option is set to `BIOS` and check for `During the next boot, force entry into the BIOS setup screen.`
-
-![image](https://github.com/seabar24/SYS-480/assets/71162295/c54c6027-2e05-4a7f-8ed5-3fed435e511a)
 
 In the FOG Dashboard, go over to `Images` > `Create New Image`:
 
@@ -298,8 +297,10 @@ Then within the `List All Images` tab we can see the Image that we just created:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/bc0ca55b-2549-4bcd-ad6a-4262ecd779ad)
 
-Boot up `xubuntu-target-capture` and select the following Boot Option. **(IMPORTANT: I had to change my Boot Option back to EFI since VMWare did not like having it set to BIOS!!)**:
+Boot up `xubuntu-target-capture` and select the following Boot Option:
 
-![image](https://github.com/seabar24/SYS-480/assets/71162295/1c1b7285-2289-470d-a396-0d653c49529c)
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7476f624-7ebf-4373-9534-c7058a363f41)
 
+Change the Boot Order so that it will Boot to the `EFI Network`. From here, the PXE will grab it and set it up for FOG Imaging.
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/dd1bedc8-7745-4a53-81e6-41719f6671dd)
