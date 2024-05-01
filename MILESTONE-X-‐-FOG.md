@@ -290,3 +290,11 @@ Then configure the image settings to the following:
 - Image Path: `/images/xubuntu-20.04`
 - Image Type: `Multiple Partition Image - Single Disk (Note Resizable) - (2)`
 
+Then click `Add` to add the Image:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7c3d1d46-0b31-48ac-8ed1-0cd9fe78919c)
+
+Then within the `List All Images` tab we can see the Image that we just created:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/bc0ca55b-2549-4bcd-ad6a-4262ecd779ad)
+
