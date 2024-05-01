@@ -298,3 +298,8 @@ Then within the `List All Images` tab we can see the Image that we just created:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/bc0ca55b-2549-4bcd-ad6a-4262ecd779ad)
 
+Boot up `xubuntu-target-capture` and select the following Boot Option. **(IMPORTANT: I had to change my Boot Option back to EFI since VMWare did not like having it set to BIOS!!)**:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/1c1b7285-2289-470d-a396-0d653c49529c)
+
+
