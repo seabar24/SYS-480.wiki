@@ -352,7 +352,7 @@ Once in the FOG Project page, we are going to select `Deploy Image`.
 
 Log in with your fog credentials:
 
-
+![image](https://github.com/seabar24/SYS-480/assets/71162295/2837f2a7-f4dc-46cc-b18a-4c3e00a80bc0)
 
 Select our `Xubuntu-20.04` and wait for the Deployment to complete.
 
