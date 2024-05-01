@@ -329,4 +329,6 @@ Boot up `xubuntu-target-capture` again and make sure to boot to the `EFI Network
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/aa720891-fa1c-4388-990f-e750c8bd3ab9)
 
+Once the Image Capture is complete, we can see that it is changes within the `Images` tab on FOG:
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/46000a05-d4f0-4917-ad92-c55f3411b2ff)
