@@ -271,5 +271,22 @@ First, use the `480-utils` script to create Full Clone VM of `Xubuntu-wan`. Name
 
 Then use the script again to create a clone from `xubuntu-20.04-base` and call it `xubuntu-capture-target`.
 
+![image](https://github.com/seabar24/SYS-480/assets/71162295/77e74723-5cd3-4c5a-b928-a6f504a61862)
 
+Go into the settings for the `xubuntu-capture-target` and make sure the Boot Option is set to `BIOS` and check for `During the next boot, force entry into the BIOS setup screen.`
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c54c6027-2e05-4a7f-8ed5-3fed435e511a)
+
+In the FOG Dashboard, go over to `Images` > `Create New Image`:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/afa60d85-7151-4f5d-9025-7175ae47dd4a)
+
+Then configure the image settings to the following:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/b75bffad-1ec4-497a-b65f-5e52c68ab787)
+
+- Image Name: `xubuntu-20.04`
+- Operating System: `Linux - (50)`
+- Image Path: `/images/xubuntu-20.04`
+- Image Type: `Multiple Partition Image - Single Disk (Note Resizable) - (2)`
 
