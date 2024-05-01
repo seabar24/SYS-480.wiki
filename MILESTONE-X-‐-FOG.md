@@ -260,7 +260,7 @@ In `Scope Options`, select the following for our `fog` server:
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/fd5eefc4-0adb-41ff-8dc4-b0822253b699)
 
-**IF YOUR XUBUNTU-CAPTURE-TARGET** IS UNABLE TO BOOT TO BIOS IN THE NEXT COMING STEPS. (LIKE MINES DID). THEN SET THE `067 Bootfile Name` STRING VALUE TO `ipxe.efi` INSTEAD OF `undionly.kpxe`!!!!!!!!!**
+**IF YOUR XUBUNTU-CAPTURE-TARGET** IS UNABLE TO BOOT TO BIOS IN THE NEXT COMING STEPS. (LIKE MINES DID). THEN SET THE `067 Bootfile Name` STRING VALUE TO `ipxe.efi` INSTEAD OF `undionly.kpxe`!!!!!!!!
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/c994281a-e617-413d-8716-172c26c5595b)
 
@@ -304,3 +304,29 @@ Boot up `xubuntu-target-capture` and select the following Boot Option:
 Change the Boot Order so that it will Boot to the `EFI Network`. From here, the PXE will grab it and set it up for FOG Imaging.
 
 ![image](https://github.com/seabar24/SYS-480/assets/71162295/dd1bedc8-7745-4a53-81e6-41719f6671dd)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6092bf4d-860f-4e0a-88a2-224624beb7b3)
+
+Choose `Quick Registration and Inventory` and wait until the install is fully complete! Once it goes through it and trys to boot up from `EFI Network` again, you can power it off and move over to FOG to see the image from `Hosts`.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/5dcc18c7-9d37-4b0e-b57a-002b41e0794f)
+
+On the Hosts Menu, we are going to select the `Capture` task and pick our `Xubuntu-20.04` as the `Host Image`:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/6d950368-9934-4273-9d2a-2abc3169d3fa)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/7b9d7c5d-83f7-4b47-84a9-5928d9ced5e8)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/c8c6764d-6bb7-4084-9a8a-c24d07665f7d)
+
+ Go over to tasks to make sure that the Capture Task is running. If not, go over to `List All Hosts` and click on the `Capture` button again to run the task:
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/bfc58638-b18f-41db-9d75-b7d3390398ea)
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/f5be3618-e697-40ab-949d-4ec368b33b83)
+
+Boot up `xubuntu-target-capture` again and make sure to boot to the `EFI Network` again so that the Image Capture will take place. This will take a little while.
+
+![image](https://github.com/seabar24/SYS-480/assets/71162295/aa720891-fa1c-4388-990f-e750c8bd3ab9)
+
+
